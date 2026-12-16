@@ -58,7 +58,7 @@
   /* ---------- tabs ---------- */
   var tabrow = $("#tabrow");
   tabrow.innerHTML = T.days.map(function (d) {
-    return '<button class="tab c-' + d.color + '" role="tab" id="tab-' + d.n + '" data-day="' + d.n + '" aria-selected="false" aria-label="第 ' + d.n + ' 天 ' + d.md + '">' +
+    return '<button class="tab" role="tab" id="tab-' + d.n + '" data-day="' + d.n + '" aria-selected="false" aria-label="第 ' + d.n + ' 天 ' + d.md + '">' +
       (todayDay && todayDay.n === d.n ? '<i class="dot" aria-hidden="true"></i>' : "") +
       "<b>D" + d.n + "</b><span>" + d.md + "</span></button>";
   }).join("");
@@ -85,9 +85,12 @@
     var links = (p.links || []).map(function (l) {
       return '<a class="btn" href="' + esc(l.url) + '" target="_blank" rel="noopener">' + ic("link") + esc(l.text) + "</a>";
     }).join("");
-    return '<li class="place"><div class="name">' + choice + esc(p.name) + "</div>" +
+    var mUrl = mapUrl(p.map || p.name);
+    var thumb = p.img ? '<a class="place-thumb" href="' + mUrl + '" target="_blank" rel="noopener" aria-label="在 Google 地圖查看 ' + esc(p.name) + '"><img src="' + esc(p.img) + '" alt="' + esc(p.name) + '" loading="lazy" decoding="async" onerror="this.parentElement.style.display=\'none\'"></a>' : "";
+    return '<li class="place"><div class="place-body"><div class="name">' + choice + esc(p.name) + "</div>" +
       (p.note ? '<div class="note">' + esc(p.note) + "</div>" : "") +
-      '<div class="actions"><a class="btn map" href="' + mapUrl(p.map || p.name) + '" target="_blank" rel="noopener">' + ic("pin") + "地圖</a>" + links + "</div></li>";
+      '<div class="actions"><a class="btn map" href="' + mUrl + '" target="_blank" rel="noopener">' + ic("pin") + "地圖</a>" + links + "</div></div>" +
+      thumb + "</li>";
   }
 
   function nowIndex(d) {
@@ -104,10 +107,16 @@
     var d = T.days[n - 1]; if (!d) d = T.days[0];
     var ni = nowIndex(d);
     var isToday = todayDay && todayDay.n === d.n;
-    var html = '<section class="view c-' + d.color + '" aria-labelledby="dh">' +
-      '<div class="day-head"><div class="seal" aria-hidden="true">' + d.wd + "</div><div>" +
-      '<div class="kicker">DAY ' + d.n + "・" + d.md + "（" + d.wd + "）" + (isToday ? '<span class="today-flag">今天</span>' : "") + "</div>" +
-      '<h2 id="dh">' + esc(d.title) + "</h2>" + (d.sub ? '<p class="sub">' + esc(d.sub) + "</p>" : "") + "</div></div>" +
+    return '<div class="view c-' + d.color + '">' +
+      '<section class="day-banner" aria-labelledby="dh"><div class="wrap">' +
+      '<div class="ed-kicker"><span>' + esc(d.en) + '</span><span class="rule" aria-hidden="true"></span><span class="zh-k">' + d.md + "（" + d.wd + "）</span>" +
+      (isToday ? '<span class="today-flag">今天</span>' : "") + "</div>" +
+      '<div class="day-title-row"><div><h2 id="dh">' + esc(d.title) + "</h2>" + (d.sub ? '<p class="sub">' + esc(d.sub) + "</p>" : "") + "</div>" +
+      '<div class="v-accent" aria-hidden="true">東京冬旅</div></div>' +
+      '<div class="photo-frame"><img src="' + esc(d.photo) + '" alt="' + esc(d.title) + '" width="960" height="540">' +
+      '<div class="photo-notch"><b>' + esc(d.code) + "</b>・" + d.md + "</div></div>" +
+      "</div></section>" +
+      '<section class="band-stone"><div class="wrap">' +
       '<ol class="timeline">' + d.blocks.map(function (b, i) {
         var tags = (b.tags || []).map(function (t) { var g = TAGS[t]; return g ? '<span class="tag ' + g[0] + '">' + ic(g[1]) + g[2] + "</span>" : ""; }).join("");
         return '<li class="block' + (i === ni ? " now" : "") + '" id="b-' + d.n + "-" + i + '">' +
@@ -120,13 +129,12 @@
           (tags ? '<div class="tags">' + tags + "</div>" : "") +
           (b.places ? '<ul class="places">' + b.places.map(placeHTML).join("") + "</ul>" : "") +
           "</article></li>";
-      }).join("") + "</ol>" + navFoot(d.n) + "</section>";
-    return html;
+      }).join("") + "</ol>" + navFoot(d.n) + "</div></section></div>";
   }
 
   function navFoot(n) {
     var prev = T.days[n - 2], next = T.days[n];
-    return '<div class="actions" style="margin-top:6px">' +
+    return '<div class="actions day-pager">' +
       (prev ? '<a class="btn grow" href="#day-' + prev.n + '">← Day ' + prev.n + "</a>" : "") +
       (next ? '<a class="btn grow solid" href="#day-' + next.n + '">Day ' + next.n + "・" + esc(next.title) + " →</a>" : '<a class="btn grow" href="#overview">看旅程總覽</a>') +
       "</div>";
@@ -134,10 +142,14 @@
 
   function renderOverview() {
     var h = T.hotel;
-    return '<section class="view c-indigo">' +
-      '<div class="page-head"><div class="kicker">OVERVIEW</div><h2>旅程總覽</h2><p class="muted small" style="margin-top:4px">12/18（五）– 12/23（三）・6 天 5 夜・' + esc(T.members) + "</p></div>" +
-      '<div class="hero"><img src="hero.jpg" alt="冬日東京插畫：晴空塔與推著嬰兒車的一家人" width="1200" height="675"></div>' +
+    return '<div class="view">' +
+      '<section class="page-head"><div class="wrap">' +
+      '<div class="ed-kicker"><span>Journey Overview</span><span class="rule" aria-hidden="true"></span><span class="zh-k">12/18–12/23</span></div>' +
+      '<h2>旅程總覽</h2><p class="muted small" style="margin-top:4px">6 天 5 夜・' + esc(T.members) + "</p>" +
+      '<div class="photo-frame"><img src="hero.jpg" alt="冬日東京晴空塔夜景" width="1200" height="675"><div class="photo-notch"><b>TOKYO</b>・WINTER</div></div>' +
+      "</div></section>" +
 
+      '<section class="band-stone"><div class="wrap">' +
       '<div class="section"><h3>' + ic("flight") + "航班</h3>" +
       T.flights.map(function (f) {
         return '<div class="panel"><div class="pass-top"><b>' + f.dir + "・" + f.date + '</b><span class="no">' + f.no + "</span></div>" +
@@ -152,29 +164,35 @@
       '<p style="margin-top:8px;font-weight:700">' + esc(h.stay) + "</p>" +
       '<ul class="list" style="margin-top:12px">' + h.notes.map(function (x) { return '<li><span class="ic">' + ic("check") + '</span><span class="muted">' + esc(x) + "</span></li>"; }).join("") + "</ul>" +
       '<div class="actions" style="margin-top:14px"><a class="btn map grow" href="' + mapUrl(h.map) + '" target="_blank" rel="noopener">' + ic("pin") + "飯店地圖</a></div></div></div>" +
+      "</div></section>" +
 
+      '<section class="band-white"><div class="wrap">' +
       '<div class="section"><h3>' + ic("sun") + "每日節奏</h3><div class=\"panel\"><ul class=\"list\">" +
       T.rules.map(function (r) { return '<li><span class="ic">' + ic(r.icon) + "</span><div><b>" + esc(r.title) + '</b><span class="muted small">' + esc(r.text) + "</span></div></li>"; }).join("") +
       "</ul></div></div>" +
 
       '<div class="section"><h3>' + ic("route") + "六天一覽</h3>" +
       T.days.map(function (d) {
-        return '<a class="daylink c-' + d.color + '" href="#day-' + d.n + '"><span class="seal">' + d.wd + '</span><span><span class="d">DAY ' + d.n + "・" + d.md + "</span><b>" + esc(d.title) + '</b></span><span class="chev">' + ic("chev") + "</span></a>";
-      }).join("") + "</div></section>";
+        return '<a class="daylink" href="#day-' + d.n + '"><img class="thumb" src="' + esc(d.photo) + '" alt="" width="76" height="52"><span><span class="d">' + esc(d.code) + "・" + d.md + "</span><b>" + esc(d.title) + '</b></span><span class="chev">' + ic("chev") + "</span></a>";
+      }).join("") + "</div></div></section></div>";
   }
 
   function renderBookings() {
-    return '<section class="view c-golden">' +
-      '<div class="page-head"><div class="kicker">BEFORE YOU GO</div><h2>預約清單</h2><p class="muted small" style="margin-top:4px">訂位請選 5 位（0–2 歲幼兒也算 1 位）</p></div>' +
+    return '<div class="view">' +
+      '<section class="page-head"><div class="wrap">' +
+      '<div class="ed-kicker"><span>Before You Go</span><span class="rule" aria-hidden="true"></span><span class="zh-k">出發前確認</span></div>' +
+      '<h2>預約清單</h2><p class="muted small" style="margin-top:4px">訂位請選 5 位（0–2 歲幼兒也算 1 位）</p>' +
+      "</div></section>" +
+      '<section class="band-stone"><div class="wrap">' +
       '<div class="section"><h3>' + ic("cal") + "門票與餐廳</h3>" +
       T.bookings.map(function (b) {
-        return '<div class="panel"><span class="pill" style="color:var(--accent);background:var(--tint)">' + esc(b.date) + "</span><h4>" + esc(b.text) + "</h4>" +
+        return '<div class="panel"><span class="pill" style="color:var(--navy);background:var(--tint)">' + esc(b.date) + "</span><h4>" + esc(b.text) + "</h4>" +
           (b.links ? '<div class="actions">' + b.links.map(function (l) { return '<a class="btn solid" href="' + esc(l.url) + '" target="_blank" rel="noopener">' + ic("link") + esc(l.text) + "</a>"; }).join("") + "</div>" : "") + "</div>";
       }).join("") + "</div>" +
       '<div class="section"><h3>' + ic("hotel") + "住宿與交通確認</h3><div class=\"panel\"><ul class=\"list check\">" +
       T.confirm.map(function (x) { return '<li><span class="ic">' + ic("check") + '</span><span class="muted">' + esc(x) + "</span></li>"; }).join("") + "</ul></div></div>" +
       '<div class="section"><h3>' + ic("coat") + "隨身裝備提醒</h3><div class=\"panel\"><ul class=\"list check\">" +
-      T.packing.map(function (x) { return '<li><span class="ic">' + ic("coat") + '</span><span class="muted">' + esc(x) + "</span></li>"; }).join("") + "</ul></div></div></section>";
+      T.packing.map(function (x) { return '<li><span class="ic">' + ic("coat") + '</span><span class="muted">' + esc(x) + "</span></li>"; }).join("") + "</ul></div></div></div></section></div>";
   }
 
   function renderSOS() {
@@ -187,8 +205,12 @@
         (c.note ? '<p class="muted small" style="margin-top:6px">' + esc(c.note) + "</p>" : "") +
         '<div class="actions"><a class="btn call grow" href="' + telUrl(c.tel) + '">' + ic("phone") + esc(c.tel) + '</a><a class="btn map" href="' + mapUrl(c.map) + '" target="_blank" rel="noopener">' + ic("pin") + "地圖</a></div></div>";
     }
-    return '<section class="view">' +
-      '<div class="page-head"><div class="kicker" style="color:var(--red)">EMERGENCY</div><h2>緊急就醫</h2><p class="muted small" style="margin-top:4px">點電話號碼即可直接撥打</p></div>' +
+    return '<div class="view">' +
+      '<section class="page-head"><div class="wrap">' +
+      '<div class="ed-kicker" style="color:var(--red)"><span>Emergency &amp; Medical</span><span class="rule" style="background:var(--red)" aria-hidden="true"></span><span class="zh-k" style="color:var(--red)">醫療資訊</span></div>' +
+      '<h2>緊急就醫</h2><p class="muted small" style="margin-top:4px">點電話號碼即可直接撥打</p>' +
+      "</div></section>" +
+      '<section class="band-stone"><div class="wrap">' +
       '<div class="sos-hero"><h4>緊急狀況・叫救護車</h4><p>呼吸困難、意識不清、嚴重受傷時直接撥打</p><a class="btn" href="tel:119">' + ic("phone") + "撥打 119</a></div>" +
       '<div class="section"><h3>' + ic("cross") + "輕症先看診所（離飯店近）</h3>" + M.clinics.map(inst).join("") + "</div>" +
       '<div class="section"><h3>' + ic("hotel") + "大型醫院（夜間急診／重症）</h3>" + M.hospitals.map(inst).join("") + "</div>" +
@@ -202,7 +224,16 @@
       M.bring.map(function (x) { return '<li><span class="ic">' + ic("check") + '</span><span class="muted">' + esc(x) + "</span></li>"; }).join("") + "</ul></div></div>" +
       '<div class="section"><h3>' + ic("chat") + "日語小抄（給櫃台看）</h3>" +
       M.phrases.map(function (p) { return '<div class="phrase"><div class="jp" lang="ja">' + esc(p.jp) + '</div><div class="zh">' + esc(p.zh) + "</div></div>"; }).join("") +
-      "</div></section>";
+      "</div></div></section></div>";
+  }
+
+  function footerHTML() {
+    return '<footer class="site-footer"><div class="wrap">' +
+      '<svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="rgba(255,255,255,.65)" stroke-width="1.6"/><circle cx="16" cy="16" r="4" fill="#C7B293"/></svg>' +
+      '<div class="f-en">TOKYO FAMILY JOURNEY</div>' +
+      '<div class="f-zh">東京家族行・祝旅途平安愉快</div>' +
+      '<div class="f-note">2026.12.18 – 12.23・三代同堂冬季旅記</div>' +
+      "</div></footer>";
   }
 
   /* ---------- router ---------- */
@@ -214,8 +245,7 @@
     else if (h === "overview" || h === "bookings" || h === "sos") view = h;
 
     var main = $("#main");
-    main.innerHTML = view === "day" ? renderDay(n) : view === "overview" ? renderOverview() : view === "bookings" ? renderBookings() : renderSOS();
-    main.insertAdjacentHTML("beforeend", "<footer>祝旅途平安愉快 ✈︎ 東京家族行</footer>");
+    main.innerHTML = (view === "day" ? renderDay(n) : view === "overview" ? renderOverview() : view === "bookings" ? renderBookings() : renderSOS()) + footerHTML();
 
     $("#tabs").hidden = view !== "day";
     Array.prototype.forEach.call(document.querySelectorAll(".tab"), function (t) { t.setAttribute("aria-selected", String(view === "day" && +t.dataset.day === n)); });
@@ -229,7 +259,7 @@
     var nowEl = document.querySelector(".block.now");
     if (nowEl && !route.scrolledNow) { route.scrolledNow = true; setTimeout(function () { nowEl.scrollIntoView({ behavior: "smooth", block: "start" }); }, 250); }
     else window.scrollTo(0, 0);
-    var sel = document.querySelector('.tab[aria-selected="true"]'); if (sel && sel.scrollIntoView) sel.blur();
+    var sel = document.querySelector('.tab[aria-selected="true"]'); if (sel && sel.blur) sel.blur();
   }
   window.addEventListener("hashchange", route);
   route();

@@ -37,77 +37,84 @@ window.TRIP = {
 
   days: [
     {
-      n: 1, date: "2026-12-18", md: "12/18", wd: "五", color: "vermilion",
+      n: 1, code: "DAY 01", en: "Arrival & Kinshicho", photo: "photos/day1.jpg",
+      date: "2026-12-18", md: "12/18", wd: "五", color: "vermilion",
       title: "抵達東京・錦糸町安頓",
-      sub: "龜戶採買",
+      sub: "精品手沖・龜戶採買",
       blocks: [
         { time: "08:25", end: "12:35", kind: "flight", label: "飛往東京",
           title: "星宇 JX800 → 成田 T2",
           text: "抵達後在成田機場搭 JR 總武線快速，直達錦糸町站（免轉乘，寶寶可在車上補眠，長輩不用搬行李轉車）。南口搭電梯出站，步行 3–4 分鐘到飯店辦入住或寄放行李。",
           tags: ["elevator"],
-          places: [{ name: "MIMARU 東京 錦糸町", map: "MIMARU東京 錦糸町" }] },
+          places: [{ name: "MIMARU 東京 錦糸町", map: "MIMARU東京 錦糸町", img: "https://mimaruhotels.com/app/uploads/2025/01/pc-1-1.jpg" }] },
         { time: "13:30", end: "17:30", kind: "coffee", label: "下午",
           title: "咖啡＋採買寶寶用品",
           text: "先喝杯經典手沖，再補齊寶寶常備用品；或搭 JR 1 站（約 2 分鐘）到龜戶買日系童裝與防寒衣物。",
           tags: ["coffee"],
           places: [
-            { name: "すみだ珈琲 Sumida Coffee", note: "經典精品手沖", map: "すみだ珈琲 錦糸町" },
-            { name: "Akachan Honpo 阿卡將本鋪", note: "錦糸町 Arcakit 5F・寶寶用品", map: "アカチャンホンポ 錦糸町アルカキット店" },
-            { name: "BREEZE（KAMEIDO CLOCK 4F）", note: "龜戶・日系童裝與防寒衣物", map: "BREEZE カメイドクロック" }
+            { name: "すみだ珈琲 Sumida Coffee", note: "經典精品手沖", map: "すみだ珈琲 錦糸町", img: "https://ximg.retty.me/crop/s320x320/q80/das/-/retty/img_repo/2l/01/39006894.jpg" },
+            { name: "Akachan Honpo 阿卡將本鋪", note: "錦糸町 Arcakit 5F・寶寶用品", map: "アカチャンホンポ 錦糸町アルカキット店", img: "https://a.mktgcdn.com/p/c_M167VCxh_MatvgvwWn2aY_pHAbcAIUBWkdo8ug3-8/508x379.jpg" },
+            { name: "BREEZE（KAMEIDO CLOCK 4F）", note: "龜戶・日系童裝與防寒衣物", map: "BREEZE カメイドクロック", img: "https://www.kameidoclock.jp/uploads/images/resized/680x418/kameidoclock/000002/000002/a242d6b6.jpg" }
           ] },
         { time: "18:00", kind: "meal", label: "晚餐",
           title: "錦糸町 PARCO 輕鬆吃",
           text: "餐後到 PARCO B1F 西友超市買水果、牛奶與副食品。",
           places: [
-            { choice: "首選", name: "Café&Meal MUJI 錦糸町PARCO店", note: "PARCO 4F・少油少鹽當季日式配菜，旁有免費木育兒童遊戲區。10:30–21:00，免預約", map: "Café&Meal MUJI 錦糸町PARCO",
+            { choice: "首選", name: "Café&Meal MUJI 錦糸町PARCO店", note: "PARCO 4F・少油少鹽當季日式配菜，旁有免費木育兒童遊戲區。10:30–21:00，免預約", map: "Café&Meal MUJI 錦糸町PARCO", img: "https://cafemeal.muji.com/uploads/attachment/file/1889/476efafb-761d-4857-8a09-abee10c560e5.jpg",
               links: [{ text: "官方門市資訊", url: "https://www.muji.com/jp/ja/shop/detail/045691" }] },
-            { choice: "備選", name: "窯MARU 亀戸 カメイドクロック店", note: "龜戶 CLOCK 內・現烤窯烤披薩與義式料理", map: "窯MARU 亀戸 カメイドクロック店",
+            { choice: "備選", name: "窯MARU 亀戸 カメイドクロック店", note: "龜戶 CLOCK 內・現烤窯烤披薩與義式料理", map: "窯MARU 亀戸 カメイドクロック店", img: "https://imgfp.hotp.jp/IMGH/71/40/P050957140/P050957140_480.jpg",
               links: [{ text: "HotPepper 線上預約", url: "https://www.hotpepper.jp/strJ003763500/" }] }
           ] }
       ]
     },
     {
-      n: 2, date: "2026-12-19", md: "12/19", wd: "六", color: "indigo",
+      n: 2, code: "DAY 02", en: "Skytree & Aquarium", photo: "photos/day2.jpg",
+      date: "2026-12-19", md: "12/19", wd: "六", color: "indigo",
       title: "晴空塔全日",
-      sub: "免移動・推車午睡",
+      sub: "免移動・推車午睡・聖誕點燈",
       blocks: [
         { time: "08:00", end: "12:00", kind: "coffee", label: "早午餐＋水族館",
           title: "清澄白河早午餐 → 墨田水族館",
           text: "從錦糸町搭半藏門線 2 站到清澄白河，享用澳式早午餐與手沖。接著到晴空塔城 5–6F 墨田水族館，全館平緩無障礙坡道，近距離看企鵝與水母，推車非常順暢。",
           tags: ["coffee", "elevator"],
           places: [
-            { name: "iki ESPRESSO", note: "清澄白河・澳式早午餐", map: "iki ESPRESSO 清澄白河" },
-            { name: "すみだ水族館 墨田水族館", note: "東京晴空塔城 5–6F", map: "すみだ水族館" }
+            { name: "iki ESPRESSO", note: "清澄白河・澳式早午餐", map: "iki ESPRESSO 清澄白河", img: "https://iki-espresso.com/cdn/shop/files/iki_Espresso_2.jpg?v=1750405368&width=3840" },
+            { name: "すみだ水族館 墨田水族館", note: "東京晴空塔城 5–6F", map: "すみだ水族館", img: "https://upload.wikimedia.org/wikipedia/commons/e/e7/Sumida-Aquarium-1.jpg" }
           ] },
         { time: "12:00", kind: "meal", label: "午餐",
-          title: "炭烤鰻魚三吃",
-          text: "道地名古屋鰻魚飯，長輩與幼兒都適合。",
-          places: [{ name: "ひつまぶし名古屋備長", note: "晴空街道 Solamachi 6F", map: "ひつまぶし名古屋備長 東京ソラマチ店" }] },
+          title: "晴空街道日式均衡定食／高空涮涮鍋",
+          text: "看完水族館直接上樓用餐，少負擔、長輩與寶寶都好入口。",
+          tags: ["elevator"],
+          places: [
+            { choice: "首選", name: "おぼんdeごはん 東京ソラマチ店", note: "晴空街道 6F・手作日式均衡定食（烤魚、肉類、豆腐時蔬與五穀飯），推車友善、方便分食給寶寶", map: "おぼんdeごはん 東京ソラマチ店", img: "https://byo.co.jp/Portals/0/10obondegohan/sliderimg3.jpg" },
+            { choice: "景觀備選", name: "熊本あか牛しゃぶしゃぶ甲梅", note: "晴空街道 31F・高樓景觀熊本赤牛涮涮鍋，清湯川燙蔬菜與嫩牛肉，長輩與幼兒皆宜", map: "熊本あか牛しゃぶしゃぶ甲梅 東京ソラマチ店", img: "https://restaurant.img-ikyu.com/rsDatas/rsData145500/r145179/orig/145179ga10000015.jpg?auto=compress%2Cformat&lossless=0&fit=crop&w=1400&h=700" }
+          ] },
         { time: "13:00", end: "15:00", kind: "nap", label: "寶寶午睡",
           title: "推車午睡・商場漫步",
           text: "寶寶在 Solamachi 內推車午睡，大人分組逛街或喝咖啡。也可以步行約 15 分鐘回飯店休息，或順逛 5F 全新親子空間。",
           tags: ["nap", "coffee"],
           places: [
-            { name: "UNLIMITED COFFEE BAR", note: "晴空塔旁・產區手沖", map: "UNLIMITED COFFEE BAR 押上" },
-            { name: "ちきゅうのにわ／ソラフルパーク", note: "Solamachi 5F 親子空間", map: "ソラフルパーク 東京ソラマチ" }
+            { name: "UNLIMITED COFFEE BAR", note: "晴空塔旁・產區手沖", map: "UNLIMITED COFFEE BAR 押上", img: "https://san-tatsu.jp/assets/uploads/2021/09/09092810/UNLIMITED-COFFEE-BAR1-750x501.jpg" },
+            { name: "ちきゅうのにわ／ソラフルパーク", note: "Solamachi 5F 親子空間", map: "ソラフルパーク 東京ソラマチ", img: "https://prcdn.freetls.fastly.net/release_image/41446/290/41446-290-cdf2aca2e5b41cf2884d84cb843802f3-800x358.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260" }
           ] },
         { time: "16:00", kind: "sight", label: "聖誕點燈",
           title: "晴空塔 Dream Christmas",
           text: "欣賞晴空塔聖誕限定燈飾與光影秀。",
           tags: ["xmas"],
-          places: [{ name: "東京スカイツリー 東京晴空塔", map: "東京スカイツリー" }] },
+          places: [{ name: "東京スカイツリー 東京晴空塔", map: "東京スカイツリー", img: "https://www.tokyo-skytree.jp/files/images/header/img_kv02-sp.webp" }] },
         { time: "18:00", kind: "meal", label: "晚餐",
           title: "晴空街道晚餐",
           text: "三選一。餐後搭半藏門線直達回錦糸町。",
           places: [
-            { name: "Ginza Grill Cardinal", note: "Solamachi 7F・洋食", map: "銀座グリルカーディナル 東京ソラマチ" },
-            { name: "6–7F 精緻和食", note: "Solamachi 美食樓層", map: "東京ソラマチ レストラン" },
-            { name: "Series the Sky", note: "31F 高空景觀中餐廳", map: "Series the Sky 東京ソラマチ 31F" }
+            { name: "Ginza Grill Cardinal", note: "Solamachi 7F・洋食", map: "銀座グリルカーディナル 東京ソラマチ", img: "https://miyoshi-grp.com/cardinal/wp-content/uploads/sites/2/2024/10/counter_4742_sp.jpg" },
+            { name: "6–7F 精緻和食", note: "Solamachi 美食樓層", map: "東京ソラマチ レストラン", img: "https://www.tokyo-solamachi.jp/img/information/mv01.jpg" },
+            { name: "Series the Sky", note: "31F 高空景觀中餐廳", map: "Series the Sky 東京ソラマチ 31F", img: "https://imgfp.hotp.jp/IMGH/81/98/P049818198/P049818198_480.jpg" }
           ] }
       ]
     },
     {
-      n: 3, date: "2026-12-20", md: "12/20", wd: "日", color: "matcha",
+      n: 3, code: "DAY 03", en: "Zoshigaya & Azabudai", photo: "photos/day3.jpg",
+      date: "2026-12-20", md: "12/20", wd: "日", color: "matcha",
       title: "鬼子母神堂還願",
       sub: "手創市集・麻布台之丘聖誕老人",
       blocks: [
@@ -115,44 +122,45 @@ window.TRIP = {
           title: "池袋 COFFEE VALLEY",
           text: "週日 09:00 開門。必點三味咖啡組合或單品手沖。",
           tags: ["coffee"],
-          places: [{ name: "COFFEE VALLEY", note: "池袋南口", map: "COFFEE VALLEY 池袋" }] },
+          places: [{ name: "COFFEE VALLEY", note: "池袋南口", map: "COFFEE VALLEY 池袋", img: "https://foodexgroup.com/corporate/wp-content/uploads/2022/12/hon-6637-1-scaled.jpg" }] },
         { time: "10:00", end: "11:30", kind: "sight", label: "還願＋市集",
           title: "雜司谷鬼子母神堂・手創市集",
           text: "祈福還願：授與所 09:00–16:00 可歸還舊御守、祈求平安。同時逛手創市集（10:00–16:00，鬼子母神堂與大鳥神社境內，手作職人市集，雨天中止）。",
           places: [
-            { name: "雑司ヶ谷 鬼子母神堂", map: "雑司ヶ谷鬼子母神堂" },
-            { name: "雑司ヶ谷 手創り市", note: "雨天中止", map: "雑司ヶ谷 手創り市 鬼子母神" }
+            { name: "雑司ヶ谷 鬼子母神堂", map: "雑司ヶ谷鬼子母神堂", img: "https://online.bunka.go.jp/heritage/43967/_209344/43967_209344962182708427078_900.jpg" },
+            { name: "雑司ヶ谷 手創り市", note: "雨天中止", map: "雑司ヶ谷 手創り市 鬼子母神", img: "https://toden-arakawasen.tokyo-np.co.jp/toden-wp/wp-content/uploads/2020/09/vol7_02.jpg" }
           ] },
         { time: "11:30", end: "12:45", kind: "meal", label: "午餐",
           title: "EAT GOOD PLACE",
           text: "11:00 起供應正餐。130 席寬敞挑高，推車友善，食材天然少負擔。",
           tags: ["elevator"],
-          places: [{ name: "EAT GOOD PLACE", note: "豐島區 IKE・SUNPARK 內", map: "EAT GOOD PLACE IKE・SUNPARK" }] },
+          places: [{ name: "EAT GOOD PLACE", note: "豐島區 IKE・SUNPARK 內", map: "EAT GOOD PLACE IKE・SUNPARK", img: "https://images.squarespace-cdn.com/content/v1/5e979fa8145fc367e3aeff92/1621600023765-KYSFWARIG1AXGX5F2D68/P1011638-EGP-20210211+%281%29.jpg" }] },
         { time: "13:00", end: "15:00", kind: "nap", label: "移動＋午睡",
           title: "地鐵移動・推車午睡",
           text: "東池袋站搭有樂町線 → 永田町站轉南北線 → 六本木一丁目站。無障礙地下連通道直通麻布台之丘，寶寶在推車內午睡。",
           tags: ["nap", "elevator"],
-          places: [{ name: "六本木一丁目駅", map: "六本木一丁目駅" }] },
+          places: [{ name: "六本木一丁目駅", map: "六本木一丁目駅", img: "https://upload.wikimedia.org/wikipedia/commons/e/ee/Roppongi_1chome-Station-2005-10-24_2.jpg" }] },
         { time: "15:00", end: "18:00", kind: "sight", label: "聖誕市集",
           title: "麻布台之丘聖誕市集",
           text: "中央廣場的 Cartier 聖誕樹與聖誕市集，並參加 12/20（日）限定的聖誕老人見面會。",
           tags: ["xmas"],
-          places: [{ name: "麻布台ヒルズ Azabudai Hills", note: "中央廣場", map: "麻布台ヒルズ 中央広場" }] },
+          places: [{ name: "麻布台ヒルズ Azabudai Hills", note: "中央廣場", map: "麻布台ヒルズ 中央広場", img: "https://www.azabudai-hills.com/sp/christmashills/assets/images/top/kv.jpg?0929" }] },
         { time: "18:00", kind: "meal", label: "晚餐",
           title: "麻布台之丘晚餐",
           text: "務必提前預約 5 位（幼兒也算 1 位）。餐後搭地鐵回錦糸町。",
           tags: ["book"],
           places: [
-            { choice: "首選", name: "AZABUDAI HILLS CAFE", note: "森 JP Tower B1F・通道寬敞，推車可直接入座", map: "AZABUDAI HILLS CAFE",
+            { choice: "首選", name: "AZABUDAI HILLS CAFE", note: "森 JP Tower B1F・通道寬敞，推車可直接入座", map: "AZABUDAI HILLS CAFE", img: "https://transithospitalitymanagement.com/en/_wp/wp-content/uploads/2024/10/01-%EF%BC%8ARe_DSC_7106-1.jpg",
               links: [{ text: "OZmall 線上訂位", url: "https://www.ozmall.co.jp/restaurant/10481/" }] },
-            { name: "Balcony by 6th", note: "3F・招牌鬆餅與義式排餐", map: "Balcony by 6th 麻布台ヒルズ" },
-            { choice: "包廂", name: "Hills House Dining 33", note: "33F・三國清三法式料理私人包廂", map: "Hills House Dining 33 麻布台ヒルズ",
+            { name: "Balcony by 6th", note: "3F・招牌鬆餅與義式排餐", map: "Balcony by 6th 麻布台ヒルズ", img: "https://balconyby6th.com/wp-content/themes/balconyby6th2023/img/02_balcony/01_balcony_top_sp.jpg" },
+            { choice: "包廂", name: "Hills House Dining 33", note: "33F・三國清三法式料理私人包廂", map: "Hills House Dining 33 麻布台ヒルズ", img: "https://www.azabudai-hills.com/assets/images/gourmet_shops/shop/ah2005_01.jpg",
               links: [{ text: "TableCheck 線上預約", url: "https://www.tablecheck.com/en/shops/dining33-azabudai-hills/reserve" }] }
           ] }
       ]
     },
     {
-      n: 4, date: "2026-12-21", md: "12/21", wd: "一", color: "persimmon",
+      n: 4, code: "DAY 04", en: "Aoyama & Omotesando", photo: "photos/day4.jpg",
+      date: "2026-12-21", md: "12/21", wd: "一", color: "persimmon",
       title: "東京玩具美術館",
       sub: "神保町咖啡・表參道南青山",
       blocks: [
@@ -160,48 +168,49 @@ window.TRIP = {
           title: "神保町 GLITCH COFFEE",
           text: "清晨品嚐極致淺焙產區手沖，之後搭地鐵前往四谷。",
           tags: ["coffee"],
-          places: [{ name: "GLITCH COFFEE & ROASTERS", note: "神保町", map: "GLITCH COFFEE & ROASTERS 神保町" }] },
+          places: [{ name: "GLITCH COFFEE & ROASTERS", note: "神保町", map: "GLITCH COFFEE & ROASTERS 神保町", img: "https://cdn.shopify.com/s/files/1/0268/2880/0195/files/glitch_coffee-scene17_1024x1024.jpg?v=1637571749" }] },
         { time: "10:00", end: "12:00", kind: "sight", label: "玩具美術館",
           title: "東京玩具美術館",
           text: "預約平日場次。舊校舍改建的溫潤木育遊戲空間，避開週末人潮。1 樓設有推車停放處與電梯。",
           tags: ["book", "elevator"],
-          places: [{ name: "東京おもちゃ美術館", note: "四谷", map: "東京おもちゃ美術館" }] },
+          places: [{ name: "東京おもちゃ美術館", note: "四谷", map: "東京おもちゃ美術館", img: "https://art-play.or.jp/area/asset/images/tokyo/img-05.jpg" }] },
         { time: "12:15", kind: "meal", label: "午餐",
           title: "表參道健康午餐",
           text: "搭地鐵前往表參道。",
           places: [
-            { choice: "首選", name: "Brown Rice Tokyo Omotesando", note: "有機和食", map: "Brown Rice Tokyo Omotesando" },
-            { choice: "備選", name: "やさい家めい Yasaiya Mei", note: "表參道 Hills 3F・時令蔬菜涮涮鍋", map: "やさい家めい 表参道ヒルズ" }
+            { choice: "首選", name: "Brown Rice Tokyo Omotesando", note: "有機和食", map: "Brown Rice Tokyo Omotesando", img: "https://brownrice.jp/wp-content/uploads/2025/08/SP_Top02.jpeg" },
+            { choice: "備選", name: "やさい家めい Yasaiya Mei", note: "表參道 Hills 3F・時令蔬菜涮涮鍋", map: "やさい家めい 表参道ヒルズ", img: "https://restaurant.img-ikyu.com/rsDatas/rsData104000/r103792/orig/103792ga10000020.jpg?auto=compress%2Cformat&lossless=0&fit=crop&w=1400&h=700" }
           ] },
         { time: "13:00", end: "15:00", kind: "nap", label: "寶寶午睡",
           title: "南青山巷弄推車午睡",
           text: "寶寶在推車內沿南青山安靜巷弄午睡。大人分組喝咖啡，順逛 10mois AOYAMA 嬰童用品與 GYRE 選品店。",
           tags: ["nap", "coffee"],
           places: [
-            { name: "Spiral Café", map: "スパイラルカフェ 青山" },
-            { name: "iff coffee roastery aoyama", note: "1 樓・推車友善", map: "iff coffee roastery aoyama",
+            { name: "Spiral Café", map: "スパイラルカフェ 青山", img: "https://www.ozmall.co.jp/restaurant/images/3438/r_1.jpg" },
+            { name: "iff coffee roastery aoyama", note: "1 樓・推車友善", map: "iff coffee roastery aoyama", img: "https://iffcoffee.com/cdn/shop/files/IMG_4438.jpg",
               links: [{ text: "官方 IG", url: "https://www.instagram.com/iff.coffee/" }] },
-            { name: "CHOP COFFEE", map: "CHOP COFFEE 表参道",
+            { name: "CHOP COFFEE", map: "CHOP COFFEE 表参道", img: "https://static.wixstatic.com/media/0cae40_6187fcb46a364a8585b5542cedaa89ee~mv2.jpg/v1/fill/w_320,h_480,q_90,enc_avif,quality_auto/0cae40_6187fcb46a364a8585b5542cedaa89ee~mv2.jpg",
               links: [{ text: "官方網站", url: "http://www.chopcoffee.com/" }] },
-            { name: "10mois AOYAMA", note: "嬰童用品", map: "10mois AOYAMA" },
-            { name: "GYRE", note: "選品店", map: "GYRE 表参道" }
+            { name: "10mois AOYAMA", note: "嬰童用品", map: "10mois AOYAMA", img: "https://www.onocom.co.jp/wp-content/uploads/2023/01/471-027-1600x1060.jpg" },
+            { name: "GYRE", note: "選品店", map: "GYRE 表参道", img: "https://gyre-omotesando.com/Rqnsv5S3jk/wp-content/uploads/2019/11/top_food_sp.jpg" }
           ] },
         { time: "16:30", kind: "sight", label: "聖誕點燈",
           title: "表參道燈飾漫步",
           text: "欣賞 Dior 聖誕限定點燈與櫸木林蔭大道夜景。",
           tags: ["xmas"],
-          places: [{ name: "表参道 イルミネーション", map: "表参道 けやき並木" }] },
+          places: [{ name: "表参道 イルミネーション", map: "表参道 けやき並木", img: "https://omotesando.or.jp/wp/wp-content/gallery/illumi2026_type2/2026-024.jpg" }] },
         { time: "18:00", kind: "meal", label: "晚餐",
           title: "北青山綠意晚餐",
           text: "餐後搭半藏門線直達回錦糸町。",
           places: [
-            { choice: "首選", name: "Racines Aoyama", note: "北青山・地中海時蔬料理", map: "Racines Aoyama" },
-            { choice: "備選", name: "やさい家めい Yasaiya Mei", note: "表參道 Hills", map: "やさい家めい 表参道ヒルズ" }
+            { choice: "首選", name: "Racines Aoyama", note: "北青山・地中海時蔬料理", map: "Racines Aoyama", img: "https://cdn2.tablecheck.com/menu_items/69ef1f0f15246199c9c9cba4/images/xl/36c807c9.jpg?1792736334" },
+            { choice: "備選", name: "やさい家めい Yasaiya Mei", note: "表參道 Hills", map: "やさい家めい 表参道ヒルズ", img: "https://restaurant.img-ikyu.com/rsDatas/rsData104000/r103792/orig/103792ga10000020.jpg?auto=compress%2Cformat&lossless=0&fit=crop&w=1400&h=700" }
           ] }
       ]
     },
     {
-      n: 5, date: "2026-12-22", md: "12/22", wd: "二", color: "golden",
+      n: 5, code: "DAY 05", en: "Futakotamagawa", photo: "photos/day5.jpg",
+      date: "2026-12-22", md: "12/22", wd: "二", color: "golden",
       title: "好餓的毛毛蟲樂園",
       sub: "二子玉川親子慢活日",
       blocks: [
@@ -209,38 +218,39 @@ window.TRIP = {
           title: "直通電車到二子玉川",
           text: "錦糸町站搭半藏門線直通東急田園都市線，免轉車約 45 分鐘直達二子玉川站。出站後先喝咖啡（09:00–20:00）。",
           tags: ["coffee"],
-          places: [{ name: "WOODBERRY COFFEE", note: "玉川高島屋 S.C. 南館 1F", map: "WOODBERRY COFFEE 玉川高島屋" }] },
+          places: [{ name: "WOODBERRY COFFEE", note: "玉川高島屋 S.C. 南館 1F", map: "WOODBERRY COFFEE 玉川高島屋", img: "https://asset.tecture.jp/uploads/upload_image/image/535107/5a9b1083-540c-4d22-9142-2d714884bbc3.jpg?width=1600" }] },
         { time: "10:00", end: "11:15", kind: "sight", label: "繪本樂園",
           title: "PLAY! PARK ERIC CARLE",
           text: "好餓的毛毛蟲主題室內樂園。平日 10:00–20:00。1 日券 2,600 日圓（飲料吧另加 300 日圓），當日可無限次進出。",
           tags: ["book"],
-          places: [{ name: "PLAY! PARK ERIC CARLE", note: "二子玉川 Rise Town Front 8F", map: "PLAY! PARK ERIC CARLE 二子玉川",
+          places: [{ name: "PLAY! PARK ERIC CARLE", note: "二子玉川 Rise Town Front 8F", map: "PLAY! PARK ERIC CARLE 二子玉川", img: "https://image.asoview-media.com/image/production/base/162979/71d5e65c-0a95-4f23-aa63-b05c13bb7279.jpeg",
             links: [{ text: "官方線上購票", url: "https://www.e-tix.jp/playec/" }] }] },
         { time: "11:15", end: "12:45", kind: "meal", label: "午餐",
           title: "100本のスプーン",
           text: "超級親子友善：精緻成人排餐、木質幼兒餐椅、免費現做離乳食。建議預約 11:00 場次。",
           tags: ["book"],
-          places: [{ name: "100本のスプーン FUTAKOTAMAGAWA", note: "二子玉川 Rise Terrace Market 2F", map: "100本のスプーン 二子玉川",
+          places: [{ name: "100本のスプーン FUTAKOTAMAGAWA", note: "二子玉川 Rise Terrace Market 2F", map: "100本のスプーン 二子玉川", img: "https://100spoons.com/wp-content/themes/100spoons/img/fk/fh-1.jpg",
             links: [{ text: "TableCheck 線上預約", url: "https://www.tablecheck.com/ja/100spoons-futakotamagawa/reserve/message" }] }] },
         { time: "13:00", end: "15:00", kind: "nap", label: "寶寶午睡",
           title: "推車午睡・悠閒逛街",
           text: "寶寶在推車內熟睡，大人在二子玉川 Rise、玉川高島屋 S.C. 或蔦屋家電慢慢逛。",
           tags: ["nap"],
           places: [
-            { name: "二子玉川 Rise", map: "二子玉川ライズ" },
-            { name: "蔦屋家電", map: "二子玉川 蔦屋家電" }
+            { name: "二子玉川 Rise", map: "二子玉川ライズ", img: "https://www.rise.sc/uploads/images/resized/0x750/rise/000008/000008/33869766.jpg" },
+            { name: "蔦屋家電", map: "二子玉川 蔦屋家電", img: "https://store.tsite.jp/static_contents/site/portal-ec/img/key/futakotamagawa.jpg" }
           ] },
         { time: "15:00", end: "17:30", kind: "sight", label: "二度入場",
           title: "樂園再玩一次 或 河岸散步",
           text: "持 1 日券再次進入樂園，或漫步到多摩川平緩河岸綠地曬冬日陽光。",
-          places: [{ name: "多摩川 河川敷", note: "二子玉川", map: "二子玉川 多摩川河川敷" }] },
+          places: [{ name: "多摩川 河川敷", note: "二子玉川", map: "二子玉川 多摩川河川敷", img: "https://tokyo.coolspot.jp/wp-content/uploads/2020/09/%E5%A4%9A%E6%91%A9%E5%B7%9D%E6%B2%B3%E5%B7%9D%E6%95%B7%E6%9C%A8%E9%99%B0.jpg" }] },
         { time: "18:00", kind: "meal", label: "晚餐",
           title: "二子玉川 或 回錦糸町",
           text: "在二子玉川商場內吃晚餐，或搭半藏門線直通列車回錦糸町，在飯店周邊吃。" }
       ]
     },
     {
-      n: 6, date: "2026-12-23", md: "12/23", wd: "三", color: "wisteria",
+      n: 6, code: "DAY 06", en: "Kinshi Park & Return", photo: "photos/day6.jpg",
+      date: "2026-12-23", md: "12/23", wd: "三", color: "wisteria",
       title: "錦糸公園放電・返台",
       sub: "",
       blocks: [
@@ -248,20 +258,20 @@ window.TRIP = {
           title: "MIMARU 早餐・退房",
           text: "辦理退房，行李寄放櫃檯。想喝咖啡的人可以 07:30 先去濱町 Single O。",
           tags: ["coffee"],
-          places: [{ name: "Single O Hamacho", note: "濱町・晨間精品咖啡", map: "Single O Hamacho" }] },
+          places: [{ name: "Single O Hamacho", note: "濱町・晨間精品咖啡", map: "Single O Hamacho", img: "https://singleo.com.au/cdn/shop/files/Hamacho_Hero_686x.jpg?v=1694064325" }] },
         { time: "09:15", end: "11:00", kind: "sight", label: "公園放電",
           title: "錦糸公園",
           text: "寶寶在平坦大草坪與兒童遊具區盡情放電，長輩可在樹蔭長椅休息。順道到 Arcakit 5F 或龜戶 BREEZE 做最後採購。",
-          places: [{ name: "錦糸公園", map: "錦糸公園" }] },
+          places: [{ name: "錦糸公園", map: "錦糸公園", img: "https://visit-sumida.jp/cms/wp-content/uploads/2021/12/02_04_kinshi-750x501-2.jpg" }] },
         { time: "11:15", end: "12:00", kind: "meal", label: "早午餐",
           title: "Café&Meal MUJI",
           text: "溫熱清爽的早午餐定食。",
-          places: [{ name: "Café&Meal MUJI 錦糸町PARCO店", note: "PARCO 4F", map: "Café&Meal MUJI 錦糸町PARCO" }] },
+          places: [{ name: "Café&Meal MUJI 錦糸町PARCO店", note: "PARCO 4F", map: "Café&Meal MUJI 錦糸町PARCO", img: "https://cafemeal.muji.com/uploads/attachment/file/1889/476efafb-761d-4857-8a09-abee10c560e5.jpg" }] },
         { time: "12:15", kind: "flight", label: "前往機場",
           title: "JR 直達成田 → 星宇 JX803",
           text: "回飯店拿行李，錦糸町南口搭電梯進站，搭 12:15 前後的 JR 總武線快速直達成田機場第 2 航廈（約 65–75 分鐘，約 13:25 抵達，寶寶在車上補午睡）。JX803 15:40 起飛 → 18:45 抵達桃園 T1。",
           tags: ["elevator", "warm"],
-          places: [{ name: "成田空港 第2ターミナル", map: "成田空港 第2ターミナル" }] }
+          places: [{ name: "成田空港 第2ターミナル", map: "成田空港 第2ターミナル", img: "https://narita.imagewave.pictures/DNZHjeZjZYdJQ71Q5yDg7Q/qrfbHvbAYMuG2ZGjQkqR5U/width=3840" }] }
       ]
     }
   ],

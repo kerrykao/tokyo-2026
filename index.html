@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>東京家族行｜12/18–12/23 行程</title>
+  <meta name="description" content="三代同堂東京 6 天 5 夜行程：每日時間表、地圖、咖啡、寶寶午睡與緊急就醫資訊。">
+  <meta name="theme-color" content="#F7F2E9">
+  <meta name="robots" content="noindex, nofollow">
+  <meta property="og:title" content="東京家族行｜12/18–12/23">
+  <meta property="og:description" content="點開看每日行程、地圖與緊急就醫資訊">
+  <meta property="og:image" content="og-image.jpg">
+  <meta property="og:type" content="website">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="東京家族行">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap">
+      <div class="brand">
+        <small>TOKYO・2026 冬</small>
+        <h1>東京家族行</h1>
+      </div>
+      <div class="status" id="status"></div>
+    </div>
+  </header>
+
+  <nav class="tabs" id="tabs" aria-label="選擇日期">
+    <div class="wrap">
+      <div class="row" role="tablist" id="tabrow"></div>
+      <button class="today-btn" id="todayBtn" type="button">回到今天</button>
+    </div>
+  </nav>
+
+  <main id="main" class="wrap" tabindex="-1"></main>
+
+  <nav class="nav" aria-label="主選單">
+    <div class="row">
+      <a href="#day" id="nav-day" data-v="day"></a>
+      <a href="#overview" id="nav-overview" data-v="overview"></a>
+      <a href="#bookings" id="nav-bookings" data-v="bookings"></a>
+      <a href="#sos" id="nav-sos" data-v="sos" class="sos"></a>
+    </div>
+  </nav>
+
+  <script src="data.js?v=3"></script>
+  <script src="app.js?v=3"></script>
+</body>
+</html>

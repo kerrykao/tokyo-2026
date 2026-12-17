@@ -179,15 +179,16 @@ window.TRIP = {
           tags: ["book", "elevator"],
           places: [{ name: "東京おもちゃ美術館", note: "四谷", map: "東京おもちゃ美術館", img: "https://art-play.or.jp/area/asset/images/tokyo/img-05.jpg" }] },
         { time: "12:15", kind: "meal", label: "午餐",
-          title: "表參道健康午餐",
-          text: "從四谷三丁目站搭丸之內線 → 赤坂見附站轉銀座線至表參道站（車程約 15–18 分鐘）。",
+          title: "しゃぶ禅 四谷店（步行即達）",
+          text: "從東京玩具美術館步行約 4–5 分鐘（12:00 開門），免搭車讓寶寶在想睡前先吃熱食。有和室座敷與個室包廂，提供涮涮鍋／壽喜燒午間定食（嫩牛肉、豆腐、蔬菜與烏龍麵）。",
+          tags: ["elevator"],
           places: [
-            { choice: "首選", name: "Brown Rice Tokyo Omotesando", note: "有機和食", map: "Brown Rice Tokyo Omotesando", img: "https://brownrice.jp/wp-content/uploads/2025/08/SP_Top02.jpeg" },
-            { choice: "備選", name: "やさい家めい Yasaiya Mei", note: "表參道 Hills 3F・時令蔬菜涮涮鍋", map: "やさい家めい 表参道ヒルズ", img: "https://restaurant.img-ikyu.com/rsDatas/rsData104000/r103792/orig/103792ga10000020.jpg?auto=compress%2Cformat&lossless=0&fit=crop&w=1400&h=700" }
+            { name: "しゃぶ禅 四谷店", note: "四谷三丁目 6F・有包廂與和室（可預約）", map: "しゃぶ禅 四谷店 東京都新宿区四谷3-8", img: "https://imgfp.hotp.jp/IMGH/43/61/P046754361/P046754361_480.jpg",
+              links: [{ text: "HotPepper 線上預約", url: "https://www.hotpepper.jp/strJ000030238/" }] }
           ] },
-        { time: "13:00", end: "15:00", kind: "nap", label: "寶寶午睡",
-          title: "南青山巷弄推車午睡",
-          text: "寶寶在推車內沿南青山安靜巷弄午睡。大人分組喝咖啡，順逛 10mois AOYAMA 嬰童用品與 GYRE 選品店。",
+        { time: "13:00", end: "15:00", kind: "nap", label: "移動＋午睡",
+          title: "地鐵往表參道・南青山推車午睡",
+          text: "餐後從四谷三丁目站搭丸之內線 → 赤坂見附站轉銀座線至表參道站（車程約 15–18 分鐘）。寶寶在推車內沿南青山安靜巷弄午睡，大人分組喝咖啡，順逛 10mois AOYAMA 嬰童用品與 GYRE 選品店。",
           tags: ["nap", "coffee"],
           places: [
             { name: "Spiral Café", map: "スパイラルカフェ 青山", img: "https://www.ozmall.co.jp/restaurant/images/3438/r_1.jpg" },

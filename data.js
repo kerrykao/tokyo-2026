@@ -237,7 +237,10 @@ window.TRIP = {
           text: "好餓的毛毛蟲主題室內樂園。平日 10:00–20:00。1 日券 2,600 日圓（飲料吧另加 300 日圓），當日可無限次進出。",
           tags: ["book"],
           places: [{ name: "PLAY! PARK ERIC CARLE", note: "二子玉川 Rise Town Front 8F", map: "PLAY! PARK ERIC CARLE 二子玉川", img: "https://image.asoview-media.com/image/production/base/162979/71d5e65c-0a95-4f23-aa63-b05c13bb7279.jpeg",
-            links: [{ text: "官方線上購票", url: "https://www.e-tix.jp/playec/" }] }] },
+            links: [
+              { text: "電子門票 PDF", url: "https://drive.google.com/file/d/1zy427Bh-HrV-jMOe0M3J1TG8eGs8-F0y/view?usp=sharing" },
+              { text: "官方線上購票", url: "https://www.e-tix.jp/playec/" }
+            ] }] },
         { time: "11:15", end: "12:45", kind: "meal", label: "午餐",
           title: "100本のスプーン（現場抽號候位）",
           text: "線上預約已滿，但保留大量當日現場席！建議 10:30–11:00 先派 1 位大人去抽號候位。超級親子友善：精緻成人排餐、木質幼兒餐椅、免費現做離乳食。",
@@ -321,7 +324,10 @@ window.TRIP = {
     { date: "12/20（日）18:00", text: "麻布台之丘晚餐：Balcony by 6th（首選）／ AZABUDAI HILLS CAFE（備選）", links: [
       { text: "AZABUDAI HILLS CAFE", url: "https://www.ozmall.co.jp/restaurant/10481/" }] },
     { date: "12/21（一）10:00", text: "四谷「東京玩具美術館」平日場次門票" },
-    { date: "12/22（二）10:00", text: "PLAY! PARK ERIC CARLE 1 日券", links: [{ text: "官方線上購票", url: "https://www.e-tix.jp/playec/" }] },
+    { date: "12/22（二）10:00", text: "PLAY! PARK ERIC CARLE 1 日券（已購票）", links: [
+      { text: "電子門票 PDF", url: "https://drive.google.com/file/d/1zy427Bh-HrV-jMOe0M3J1TG8eGs8-F0y/view?usp=sharing" },
+      { text: "官方線上購票", url: "https://www.e-tix.jp/playec/" }
+    ] },
     { date: "12/22（二）11:00", text: "100本のスプーン 午餐", links: [{ text: "TableCheck 預約", url: "https://www.tablecheck.com/ja/100spoons-futakotamagawa/reserve/message" }] }
   ],
   confirm: [

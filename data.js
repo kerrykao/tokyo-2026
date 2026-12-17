@@ -122,10 +122,13 @@ window.TRIP = {
       sub: "手創市集・麻布台之丘聖誕老人",
       blocks: [
         { time: "08:30", kind: "coffee", label: "咖啡",
-          title: "私立珈琲小学校 錦糸公園校舎",
-          text: "週日 08:00 開門，離飯店步行約 7 分鐘。喝精品咖啡配無添加布丁（店內座位較少，也可外帶至錦糸公園旁長椅享用）。餐後從錦糸町站搭 JR 總武線 → 秋葉原轉山手線至池袋，再轉都電荒川線或副都心線前往鬼子母神堂（車程約 35–40 分鐘）。",
+          title: "私立珈琲小学校 或 BLUE BREW",
+          text: "週日皆 08:00 開門：首選「私立珈琲小学校」離飯店步行約 7 分鐘（精品咖啡配無添加布丁，可外帶至錦糸公園長椅）；若想體驗古民家自家焙煎，也可搭計程車約 6 分鐘去京島「BLUE BREW COFFEE ROASTER」。餐後從錦糸町站搭 JR 總武線 → 秋葉原轉山手線至池袋，再轉都電荒川線或副都心線前往鬼子母神堂（車程約 35–40 分鐘）。",
           tags: ["coffee"],
-          places: [{ name: "Coffee Elementary School（私立珈琲小学校）", note: "錦糸公園旁・全席禁煙", map: "私立珈琲小学校 錦糸公園校舎 東京都墨田区錦糸4-9-9", img: "https://tblg.k-img.com/restaurant/images/Rvw/312105/640x640_rect_133b4b5e4a97f3000a24f0a01a9db864.jpg" }] },
+          places: [
+            { choice: "首選", name: "Coffee Elementary School（私立珈琲小学校）", note: "錦糸公園旁・全席禁煙", map: "私立珈琲小学校 錦糸公園校舎 東京都墨田区錦糸4-9-9", img: "https://tblg.k-img.com/restaurant/images/Rvw/312105/640x640_rect_133b4b5e4a97f3000a24f0a01a9db864.jpg" },
+            { choice: "備選", name: "BLUE BREW COFFEE ROASTER", note: "京島古民家自家焙煎・週日 08:00 開門", map: "BLUE BREW COFFEE ROASTER 東京都墨田区京島2-25-3", img: "https://ximg.retty.me/crop/s320x320/q80/das/-/retty/img_repo/2l/01/38834234.jpg" }
+          ] },
         { time: "10:00", end: "11:30", kind: "sight", label: "還願＋市集",
           title: "雜司谷鬼子母神堂・手創市集",
           text: "祈福還願：授與所 09:00–16:00 可歸還舊御守、祈求平安。同時逛手創市集（10:00–16:00，鬼子母神堂與大鳥神社境內，手作職人市集，雨天中止）。",
@@ -188,28 +191,29 @@ window.TRIP = {
           ] },
         { time: "13:00", end: "15:00", kind: "nap", label: "移動＋午睡",
           title: "地鐵往表參道・南青山推車午睡",
-          text: "餐後從四谷三丁目站搭丸之內線 → 赤坂見附站轉銀座線至表參道站（車程約 15–18 分鐘）。寶寶在推車內沿南青山安靜巷弄午睡，大人分組喝咖啡，順逛 10mois AOYAMA 嬰童用品與 GYRE 選品店。",
+          text: "餐後從四谷三丁目站搭丸之內線 → 赤坂見附站轉銀座線至表參道站（車程約 15–18 分鐘）。寶寶在推車內沿南青山安靜巷弄午睡，大人分組喝咖啡、順逛 10mois AOYAMA 嬰童用品、GYRE、表參道 Hills 與 KIDDY LAND。",
           tags: ["nap", "coffee"],
           places: [
-            { name: "Spiral Café", map: "スパイラルカフェ 青山", img: "https://www.ozmall.co.jp/restaurant/images/3438/r_1.jpg" },
             { name: "iff coffee roastery aoyama", note: "1 樓・推車友善", map: "iff coffee roastery aoyama 東京都港区南青山4-5-8", img: "https://iffcoffee.com/cdn/shop/files/IMG_4438.jpg",
               links: [{ text: "官方 IG", url: "https://www.instagram.com/iff.coffee/" }] },
-            { name: "CHOP COFFEE", map: "CHOP COFFEE OMOTESANDO 東京都渋谷区神宮前5-44-12", img: "https://static.wixstatic.com/media/0cae40_6187fcb46a364a8585b5542cedaa89ee~mv2.jpg/v1/fill/w_320,h_480,q_90,enc_avif,quality_auto/0cae40_6187fcb46a364a8585b5542cedaa89ee~mv2.jpg",
-              links: [{ text: "官方網站", url: "http://www.chopcoffee.com/" }] },
-            { name: "10mois AOYAMA", note: "嬰童用品", map: "10mois AOYAMA Flagship 東京都港区南青山5-7-23", img: "https://www.onocom.co.jp/wp-content/uploads/2023/01/471-027-1600x1060.jpg" },
-            { name: "GYRE", note: "選品店", map: "GYRE 東京都渋谷区神宮前5-10-1", img: "https://gyre-omotesando.com/Rqnsv5S3jk/wp-content/uploads/2019/11/top_food_sp.jpg" }
+            { name: "10mois AOYAMA", note: "南青山・嬰童用品", map: "10mois AOYAMA Flagship 東京都港区南青山5-7-23", img: "https://www.onocom.co.jp/wp-content/uploads/2023/01/471-027-1600x1060.jpg" },
+            { name: "GYRE", note: "表參道・設計選品店（MoMA / HAY）", map: "GYRE 東京都渋谷区神宮前5-10-1", img: "https://gyre-omotesando.com/Rqnsv5S3jk/wp-content/uploads/2019/11/top_food_sp.jpg" },
+            { name: "表参道ヒルズ Omotesando Hills", note: "全館平緩坡道＋電梯與哺乳室，好推車", map: "表参道ヒルズ 東京都渋谷区神宮前4-12-10", img: "https://www.omotesandohills.com/events/images/OH_Winter_Hitosara2026_w1280h770.jpg" },
+            { name: "キデイランド原宿店 KIDDY LAND", note: "電梯直達各樓層・吉伊卡哇／史努比／Tomica 玩具", map: "キデイランド原宿店 東京都渋谷区神宮前6-1-9", img: "https://d2goguvysdoarq.cloudfront.net/system/facility_photos/photos/78575/normal.jpg?1474014797" }
           ] },
         { time: "16:30", kind: "sight", label: "聖誕點燈",
           title: "表參道燈飾漫步",
-          text: "欣賞 Dior 聖誕限定點燈與櫸木林蔭大道夜景。",
+          text: "約 16:30 天黑點燈，從 KIDDY LAND／表參道 Hills 沿櫸木大道往表參道站方向散步，欣賞 Dior 聖誕限定點燈（邊走邊拍約 30–40 分鐘）。12 月傍晚較冷，之後建議帶長輩與寶寶進表參道 Hills 吹暖氣、換尿布，或提早至ののあおやま休息，18:00 準時入座晚餐。",
           tags: ["xmas"],
           places: [{ name: "表参道 イルミネーション", map: "表参道ヒルズ 東京都渋谷区神宮前4-12-10", img: "https://omotesando.or.jp/wp/wp-content/gallery/illumi2026_type2/2026-024.jpg" }] },
         { time: "18:00", kind: "meal", label: "晚餐",
-          title: "北青山綠意晚餐",
-          text: "餐後從表參道站搭半藏門線免轉車直達回錦糸町（車程約 26 分鐘）。",
+          title: "青山／表參道晚餐",
+          text: "餐後步行約 5 分鐘至表參道站，搭半藏門線免轉車直達回錦糸町（車程約 26 分鐘）。",
           places: [
-            { choice: "首選", name: "Racines Aoyama", note: "北青山・地中海時蔬料理", map: "Racines Aoyama", img: "https://cdn2.tablecheck.com/menu_items/69ef1f0f15246199c9c9cba4/images/xl/36c807c9.jpg?1792736334" },
-            { choice: "備選", name: "やさい家めい Yasaiya Mei", note: "表參道 Hills", map: "やさい家めい 表参道ヒルズ", img: "https://restaurant.img-ikyu.com/rsDatas/rsData104000/r103792/orig/103792ga10000020.jpg?auto=compress%2Cformat&lossless=0&fit=crop&w=1400&h=700" }
+            { choice: "首選", name: "THE BELCOMO", note: "THE AOYAMA GRAND HOTEL 4F・電梯直達、推車友善，義大利麵／薯條／漢堡排與日式菜色", map: "THE BELCOMO 東京都港区北青山2-14-4", img: "https://ximg.retty.me/crop/s600x600/-/retty/img_repo/l/01/29140328.jpg",
+              links: [{ text: "TableCheck 線上訂位", url: "https://www.tablecheck.com/ja/belcomo" }] },
+            { choice: "備選", name: "とんかつ まい泉 青山本店", note: "表參道 Hills 後方步行 3 分・軟嫩腰內豬排、有兒童餐與兒童椅，推車可入", map: "とんかつ まい泉 青山本店 東京都渋谷区神宮前4-8-5", img: "https://mai-sen.com/wp-content/uploads/2026/06/20260903123441-66bb0ea83c57da6482851cbddb309d35.webp" },
+            { choice: "備選", name: "やさい家めい Yasaiya Mei", note: "表參道 Hills 3F・時令蔬菜涮涮鍋，免走出室外", map: "やさい家めい 表参道ヒルズ", img: "https://restaurant.img-ikyu.com/rsDatas/rsData104000/r103792/orig/103792ga10000020.jpg?auto=compress%2Cformat&lossless=0&fit=crop&w=1400&h=700" }
           ] }
       ]
     },
@@ -244,13 +248,22 @@ window.TRIP = {
             { name: "二子玉川 Rise", map: "二子玉川ライズ", img: "https://www.rise.sc/uploads/images/resized/0x750/rise/000008/000008/33869766.jpg" },
             { name: "蔦屋家電", map: "二子玉川 蔦屋家電", img: "https://store.tsite.jp/static_contents/site/portal-ec/img/key/futakotamagawa.jpg" }
           ] },
-        { time: "15:00", end: "17:30", kind: "sight", label: "二度入場",
-          title: "樂園再玩一次 或 河岸散步",
-          text: "持 1 日券再次進入樂園，或漫步到多摩川平緩河岸綠地曬冬日陽光。",
-          places: [{ name: "多摩川 河川敷", note: "二子玉川", map: "二子玉川公園 東京都世田谷区玉川1-16-1", img: "https://tokyo.coolspot.jp/wp-content/uploads/2020/09/%E5%A4%9A%E6%91%A9%E5%B7%9D%E6%B2%B3%E5%B7%9D%E6%95%B7%E6%9C%A8%E9%99%B0.jpg" }] },
+        { time: "15:00", end: "17:30", kind: "coffee", label: "玩具＋咖啡",
+          title: "蔦屋家電 2F 繪本玩具 ＋ OGAWA COFFEE",
+          text: "先逛二子玉川 蔦屋家電 2F（繪本＆BorneLund 知育玩具區），接著搭田園都市線 2 站（約 4 分鐘）到櫻新町站步行約 3 分鐘，至「OGAWA COFFEE LABORATORY 桜新町」喝現選單品手沖咖啡（Micro Roastery 旗艦店，空間寬敞好推車）。",
+          tags: ["coffee"],
+          places: [
+            { name: "二子玉川 蔦屋家電 2F（繪本＆玩具區）", note: "10:00–20:00・BorneLund 知育玩具", map: "二子玉川 蔦屋家電", img: "https://store.tsite.jp/static_contents/site/portal-ec/img/key/futakotamagawa.jpg" },
+            { name: "OGAWA COFFEE LABORATORY 桜新町", note: "櫻新町站徒歩 3 分・08:00–21:30", map: "OGAWA COFFEE LABORATORY 桜新町 東京都世田谷区新町3-23-8", img: "https://www.ozmall.co.jp/restaurant/images/11598/r_1.jpg" }
+          ] },
         { time: "18:00", kind: "meal", label: "晚餐",
-          title: "二子玉川 或 回錦糸町",
-          text: "在二子玉川商場內吃晚餐，或搭半藏門線直通列車免轉車回錦糸町（車程約 45 分鐘），在飯店周邊吃。" }
+          title: "Yakitori Next Circle（首選）／喫茶ニット・しらつゆ（備選）",
+          text: "從櫻新町搭田園都市線直通半藏門線（免轉車約 40 分鐘）回錦糸町吃晚餐！首選全席禁煙的炭火燒鳥「Yakitori Next Circle」；若想吃清淡洋食或早點休息，備選有飯店旁的「喫茶ニット（營業至 20:00）」與老牌洋食「しらつゆ（晚餐 17:30–22:00，推車需收折）」。",
+          places: [
+            { choice: "首選", name: "Yakitori Next Circle（ヤキトリネクストサークル）", note: "錦糸町南口・17:00–23:00・全席禁煙・Google 4.7★", map: "Yakitori Next Circle 東京都墨田区江東橋2-16-8", img: "https://imgfp.hotp.jp/IMGH/58/73/P046765873/P046765873_480.jpg" },
+            { choice: "備選", name: "喫茶ニット（Café Knit）", note: "江東橋 4-26-12・11:00–20:00・60 席全席禁煙・拿坡里麵／厚鬆餅", map: "ニット 東京都墨田区江東橋4-26-12", img: "https://tblg.k-img.com/restaurant/images/Rvw/70186/640x640_rect_70186717.jpg" },
+            { choice: "備選", name: "洋食 しらつゆ（Shiratsuyu）", note: "錦糸 4-1-7・17:30–22:00（L.O. 21:15）・全席禁煙・漢堡排／蛋包飯", map: "レストラン シラツユ 東京都墨田区錦糸4-1-7", img: "https://ximg.retty.me/crop/s700x700/q80/das/-/retty/img_repo/2l/01/39890815.jpg" }
+          ] }
       ]
     },
     {
@@ -259,25 +272,38 @@ window.TRIP = {
       title: "錦糸公園放電・返台",
       sub: "",
       blocks: [
-        { time: "08:00", end: "09:15", kind: "hotel", label: "早餐＋退房",
-          title: "MIMARU 早餐・退房",
-          text: "辦理退房，行李寄放櫃檯。想喝咖啡的人可以 07:30 先去濱町 Single O（計程車約 10 分鐘，或搭半藏門線轉新宿線約 12 分鐘至濱町站）。",
+        { time: "08:00", end: "09:15", kind: "meal", label: "晨間早餐",
+          title: "晨間咖啡與周邊麵包店",
+          text: "最後一天不趕行程。想喝精品咖啡可 08:00 去濱町「Single O Hamacho」（計程車約 10 分鐘／地鐵約 12 分鐘）；早餐可散步買飯店周邊 3 家週三有營業的麵包店回房享用（註：BLUE BREW COFFEE ROASTER 週三公休，已改排在 Day 3 週日）。",
           tags: ["coffee"],
-          places: [{ name: "Single O Hamacho", note: "濱町・晨間精品咖啡", map: "Single O Hamacho", img: "https://singleo.com.au/cdn/shop/files/Hamacho_Hero_686x.jpg?v=1694064325" }] },
-        { time: "09:15", end: "11:00", kind: "sight", label: "公園放電",
-          title: "錦糸公園",
-          text: "飯店步行約 7 分鐘。寶寶在平坦大草坪與兒童遊具區盡情放電，長輩可在樹蔭長椅休息。順道到 Arcakit 5F 或龜戶（JR 1 站約 2 分鐘）BREEZE 做最後採購。",
+          places: [
+            { name: "Single O Hamacho", note: "濱町・08:00 開門・晨間精品咖啡", map: "Single O Hamacho", img: "https://singleo.com.au/cdn/shop/files/Hamacho_Hero_686x.jpg?v=1694064325" },
+            { name: "BOUL'ANGE 錦糸町店", note: "北口 Termina 2・08:00–21:00・可頌＆丹麥麵包", map: "BOUL'ANGE 錦糸町店 東京都墨田区錦糸1-2-47", img: "https://static.rtrp.jp/spot/aa18bf6c-0799-4756-b58c-8be91b5eec7d/images/ed92935a-dd3e-4787-aca6-724d180e1a26_m.jpg" },
+            { name: "ベーカリー花火（Bakery Hanabi）", note: "亀沢 4-8-5・週三 09:00–17:00・金賞咖哩麵包", map: "ベーカリー花火 東京都墨田区亀沢4-8-5", img: "https://bakeryhanabi.com/img/pic_slide02.jpg" },
+            { name: "ひよしや 街角のパン屋さん", note: "江東橋 5-5-15・07:00–19:00・在地老麵包店", map: "ひよしや 街角のパン屋さん 東京都墨田区江東橋5-5-15", img: "https://thecitybakery.jp/wp-content/themes/city-bakery/assets/img/top/top-img-02.jpg" }
+          ] },
+        { time: "09:15", end: "10:15", kind: "sight", label: "公園放電",
+          title: "錦糸公園（或最後採購）",
+          text: "飯店步行約 7 分鐘。讓寶寶在平坦草坪與兒童遊具區放電，長輩可在樹蔭長椅休息；若想補齊伴手禮，也可到車站旁 Arcakit 或錦糸町周邊採購。",
           places: [{ name: "錦糸公園", map: "錦糸公園", img: "https://visit-sumida.jp/cms/wp-content/uploads/2021/12/02_04_kinshi-750x501-2.jpg" }] },
-        { time: "11:15", end: "12:00", kind: "meal", label: "早午餐",
-          title: "Café&Meal MUJI",
-          text: "飯店步行約 4 分鐘，溫熱清爽的早午餐定食。",
-          places: [{ name: "Café&Meal MUJI 錦糸町PARCO店", note: "PARCO 4F", map: "Café&Meal MUJI 錦糸町パルコ", img: "https://cafemeal.muji.com/uploads/attachment/file/1889/476efafb-761d-4857-8a09-abee10c560e5.jpg" }] },
-        { time: "12:05", kind: "flight", label: "前往機場",
-          title: "前往成田 T2 → 星宇 JX803",
-          text: "JX803 15:40 起飛 → 18:45 抵達桃園 T1。可依當天步調選擇：\n• 利木津巴士（最順時段）：12:05 由錦糸町北口「東武ホテルレバント東京」發車 → 13:55 抵成田 T2（¥3,100，免扛行李，建議先線上訂位）。\n• スカイツリーシャトル巴士：10:50 錦糸町站發車 → 11:53 抵成田 T2（¥2,000，時間最充裕；13:00 班次 14:03 到較趕不建議）。\n• 電車備選：12:15 前後從錦糸町南口搭電梯進站，搭 JR 總武線快速直達成田 T2（約 65–75 分鐘，約 13:25 抵達）。",
-          tags: ["elevator", "warm"],
+        { time: "10:15", end: "11:00", kind: "hotel", label: "整理退房",
+          title: "MIMARU 整理行李・辦理退房",
+          text: "MIMARU 東京錦糸町標準退房時間為 11:00。預留 45 分鐘不慌不忙收好戰利品、檢查護照與隨身物品，11:00 退房後直接拉行李出發去機場，不必寄放再折返。",
+          places: [{ name: "MIMARU 東京 錦糸町", map: "MIMARU 東京 錦糸町", img: "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=600&q=80" }] },
+        { time: "11:10", end: "12:35", kind: "transit", label: "前往機場",
+          title: "直達成田 T2（11:24 JR 快速／10:50 巴士）",
+          text: "• JR 總武線快速直達（最順不趕）：11:24 錦糸町發車 → 約 12:33 直抵成田 T2（南口有電梯直達月台，免轉車）。\n• スカイツリーシャトル巴士：若想更早到機場，可 10:30 退房搭 10:50 錦糸町南口發車 → 11:53 抵成田 T2（¥2,000）。\n• 利木津巴士備選：12:05 由北口「東武ホテルレバント東京」發車 → 13:55 抵成田 T2（¥3,100，免扛行李，選這班建議 11:00 先在飯店旁買輕食／便當上車吃）。",
+          tags: ["elevator"],
           places: [{ name: "成田空港 第2ターミナル", map: "成田空港 第2ターミナル", img: "https://narita.imagewave.pictures/DNZHjeZjZYdJQ71Q5yDg7Q/qrfbHvbAYMuG2ZGjQkqR5U/width=3840",
-            links: [{ text: "利木津巴士訂位", url: "https://www.limousinebus.co.jp/en/line/detail/Narita-KinshichoToyochoAsakusa/" }] }] }
+            links: [{ text: "利木津巴士訂位", url: "https://www.limousinebus.co.jp/en/line/detail/Narita-KinshichoToyochoAsakusa/" }] }] },
+        { time: "12:35", kind: "flight", label: "機場午餐・返台",
+          title: "成田 T2 4F 悠閒午餐 → 星宇 JX803（15:40 起飛）",
+          text: "12:33 抵達後先辦理登機托運行李，兩手空空上 4F 餐廳街（安檢前）輕鬆吃午餐！推薦全席禁煙、長輩與寶寶都好入口的餐廳：\n• 信州そば処 そじ坊（07:00–21:00・蕎麥麵＆親子丼，可看飛機）\n• ラ・トック La Toque（07:30–21:00・蛋包飯／咖哩／漢堡排，Google 4.4★）\n• むぎとオリーブ（08:00–20:00・清爽蛤蜊雞湯拉麵）\n• 謝朋殿（08:30–21:00・中華合菜，多人好點餐）\n吃飽後約 14:15 過安檢逛免稅店，15:40 起飛 → 18:45 抵桃園 T1。",
+          tags: ["warm"],
+          places: [
+            { choice: "推薦", name: "信州そば処 そじ坊（成田 T2 4F）", note: "T2 本館 4F・07:00–21:00・蕎麥麵／親子丼・可看飛機", map: "信州そば処 そじ坊 成田空港第2ターミナル", img: "https://narita.imagewave.pictures/DNZHjeZjZYdJQ71Q5yDg7Q/dd2c68c6-f6ea-4124-c1ce-56793090c100/width=3840" },
+            { choice: "推薦", name: "ラ・トック La Toque（成田 T2 4F）", note: "T2 本館 4F・07:30–21:00・洋食／蛋包飯／漢堡排・4.4★", map: "ラ・トック 成田空港第2ターミナル", img: "https://narita.imagewave.pictures/DNZHjeZjZYdJQ71Q5yDg7Q/4040b560-ccc9-4efd-ff45-71f99e678200/width=3840" }
+          ] }
       ]
     }
   ],

@@ -44,7 +44,7 @@ window.TRIP = {
       blocks: [
         { time: "08:25", end: "12:35", kind: "flight", label: "飛往東京",
           title: "星宇 JX800 → 成田 T2",
-          text: "抵達後可選搭機場巴士或電車直達錦糸町（皆免轉乘，長輩與推車零負擔）：\n• 機場巴士（スカイツリーシャトル）：成田 T2 1F 10 號站牌 13:40 發車 → 14:45 抵錦糸町站（約 65 分鐘，大人 ¥2,000／兒童 ¥1,000，行李與推車放車下行李廂；若班機延誤可改搭 14:30 利木津巴士至東武ホテルレバント東京，或 16:15 下一班）。\n• 電車備選：JR 總武線快速直達錦糸町站（約 65–75 分鐘，¥1,340），南口搭電梯出站，步行 3–4 分鐘到飯店。",
+          text: "抵達後可選搭機場巴士或電車直達錦糸町（皆免轉乘，長輩與推車零負擔）：\n• 機場巴士（スカイツリーシャトル）：成田 T2 1F 10 號站牌 13:40 發車 → 14:45 抵錦糸町站（約 65 分鐘，大人 ¥2,000／兒童 ¥1,000，行李與推車放車下行李廂；若班機延誤可改搭 14:30 利木津巴士至東武ホテルレバント東京，或 16:15 下一班）。\n  ▸ 現場怎麼買：出關後直接到成田 T2 抵達大廳的「LCB 巴士售票櫃檯（LCBバスチケットカウンター）」，買最近一班有空位的車票即可（可刷卡、現金、Suica/PASMO 等交通卡）。小技巧：官方線上預約最晚到發車前 10 分鐘，領完行李發現時間剛剛好，也可直接滑手機訂或現場櫃檯買。\n• 電車備選：JR 總武線快速直達錦糸町站（約 65–75 分鐘，¥1,340），南口搭電梯出站，步行 3–4 分鐘到飯店。",
           tags: ["elevator"],
           places: [{ name: "MIMARU 東京 錦糸町", map: "MIMARU Tokyo Kinshicho 東京都墨田区江東橋4-11-5", img: "https://mimaruhotels.com/app/uploads/2025/01/pc-1-1.jpg",
             links: [{ text: "巴士線上預約", url: "https://www.japanbusonline.com/en/CourseSearch/11200540001" }] }] },
@@ -110,7 +110,8 @@ window.TRIP = {
           text: "依下午體力二選一（皆有適合幼兒的餐點）：若全日待在晴空塔，吃 Solamachi 7F 經典洋食，餐後搭半藏門線 1 站（約 2 分鐘）回錦糸町；若先回 MIMARU 午睡，晚上步行約 7 分鐘至 Arcakit 10F 吃和牛燒肉。",
           places: [
             { name: "Ginza Grill Cardinal", note: "晴空塔方案・Solamachi 7F 洋食｜嫩蛋歐姆飯、漢堡排、薯條、兒童餐，有兒童餐椅", map: "洋食屋 銀座グリルカーディナル 東京ソラマチ", img: "https://miyoshi-grp.com/cardinal/wp-content/uploads/sites/2/2024/10/counter_4742_sp.jpg" },
-            { name: "焼肉名菜 福寿 アルカキット錦糸町店", note: "近 MIMARU 方案・Arcakit 10F 和牛燒肉｜有包廂、看晴空塔夜景、拌飯與湯麵，商場有電梯與哺乳室", map: "焼肉名菜 福寿 アルカキット錦糸町店 東京都墨田区錦糸2-2-1", img: "https://fukuju-kinshicho.com/wp-content/uploads/2022/02/ogp_kinshicho.jpg" },
+            { name: "焼肉名菜 福寿 アルカキット錦糸町店", note: "近 MIMARU 方案・Arcakit 10F 和牛燒肉｜HotPepper 可即時預約（選「不指定座位・禁煙」，建議手機操作）", map: "焼肉名菜 福寿 アルカキット錦糸町店 東京都墨田区錦糸2-2-1", img: "https://fukuju-kinshicho.com/wp-content/uploads/2022/02/ogp_kinshicho.jpg",
+              links: [{ text: "HotPepper 線上預約", url: "https://www.hotpepper.jp/strJ003942902/" }] },
             { name: "Somen（双麺 錦糸町本店）", note: "備案・錦糸町北口步行 4 分｜魚介煮干拉麵與沾麵，另有白飯與薯條、全席禁煙有桌席", map: "双麺 錦糸町本店 東京都墨田区錦糸1-4-10", img: "https://ximg.retty.me/crop/s320x320/q80/das/-/retty/img_repo/2l/01/38644270.jpg" }
           ] }
       ]
@@ -138,11 +139,12 @@ window.TRIP = {
           ] },
         { time: "11:30", end: "12:45", kind: "meal", label: "午餐",
           title: "隠れ房 池袋店（備案：杵屋 烏龍麵）",
-          text: "從鬼子母神堂步行約 12–15 分鐘（或搭都電荒川線 1 站至東池袋四丁目再步行約 8 分鐘）。11:30 開門，有完全個室包廂與座敷，提供烤魚、豆腐、溫和日式午間套餐；備案可至東池袋站直通的 Sunshine City Alpa 3F 吃手打烏龍麵與兒童餐。",
+          text: "從鬼子母神堂步行約 12–15 分鐘（或搭都電荒川線 1 站至東池袋四丁目再步行約 8 分鐘）。「隠れ房」一休可訂但無純訂位，僅限午餐會席 ¥2,500 起／人（篩選乳幼児可後僅剩禁煙沙發桌席，推車寄櫃檯，當日取消收 100%）；不想受限套餐可改選免預約的 Sunshine City Alpa 3F「杵屋」手打烏龍麵。",
           tags: ["elevator"],
           places: [
-            { name: "隠れ房 池袋店", note: "東池袋 6F・有完全個室包廂（可預約）", map: "隠れ房 池袋店 東京都豊島区東池袋1-41-4", img: "https://imgfp.hotp.jp/IMGH/30/23/P022523023/P022523023_480.jpg" },
-            { name: "杵屋 サンシャインシティ アルパ店", note: "備案・Alpa 3F 手打烏龍麵（有兒童餐、商場電梯與哺乳室齊全）", map: "杵屋 サンシャインシティ アルパ 東京都豊島区東池袋3-1-1", img: "https://gourmet-kineya.co.jp/showByFilepath/uploads/brand/images/Frame-85.webp" }
+            { name: "隠れ房 池袋店", note: "東池袋 6F・一休可訂禁煙沙發桌席（僅限會席 ¥2,500 起／推車寄櫃檯）", map: "隠れ房 池袋店 東京都豊島区東池袋1-41-4", img: "https://imgfp.hotp.jp/IMGH/30/23/P022523023/P022523023_480.jpg",
+              links: [{ text: "一休線上訂位", url: "https://restaurant.ikyu.com/115904" }] },
+            { name: "杵屋 サンシャインシティ アルパ店", note: "免預約備案・Alpa 3F 手打烏龍麵（有兒童餐、商場電梯與哺乳室齊全）", map: "杵屋 サンシャインシティ アルパ 東京都豊島区東池袋3-1-1", img: "https://gourmet-kineya.co.jp/showByFilepath/uploads/brand/images/Frame-85.webp" }
           ] },
         { time: "13:00", end: "15:00", kind: "nap", label: "移動＋午睡",
           title: "地鐵移動・推車午睡",
@@ -155,13 +157,14 @@ window.TRIP = {
           tags: ["xmas"],
           places: [{ name: "麻布台ヒルズ Azabudai Hills", note: "中央廣場", map: "麻布台ヒルズ 東京都港区麻布台1-3-1", img: "https://www.azabudai-hills.com/sp/christmashills/assets/images/top/kv.jpg?0929" }] },
         { time: "18:00", kind: "meal", label: "晚餐",
-          title: "麻布台之丘晚餐",
-          text: "務必提前預約 5 位（幼兒也算 1 位）。餐後從六本木一丁目站搭南北線 → 永田町站轉半藏門線回錦糸町（車程約 28–32 分鐘）。",
+          title: "麻布台之丘晚餐（AZABUDAI HILLS CAFE 首選）",
+          text: "原首選 Balcony by 6th 17:00–20:30 已客滿（僅剩 20:45 對幼兒偏晚），改以「AZABUDAI HILLS CAFE」為首選；因 OZmall 暫停服務且線上僅開放 4 位，請電洽 03-6277-6623 預約 5 位（或當日現場候位）。餐後從六本木一丁目站搭南北線 → 永田町站轉半藏門線回錦糸町（約 28–32 分鐘）。",
           tags: ["book"],
           places: [
-            { choice: "首選", name: "Balcony by 6th", note: "3F・招牌鬆餅與義式排餐（建議事先訂位）", map: "Balcony by 6th 東京都港区麻布台1-3-1", img: "https://balconyby6th.com/wp-content/themes/balconyby6th2023/img/02_balcony/01_balcony_top_sp.jpg" },
-            { choice: "備選", name: "AZABUDAI HILLS CAFE", note: "森 JP Tower B1F・通道寬敞，推車可直接入座", map: "AZABUDAI HILLS CAFE 東京都港区麻布台1-3-1", img: "https://transithospitalitymanagement.com/en/_wp/wp-content/uploads/2024/10/01-%EF%BC%8ARe_DSC_7106-1.jpg",
-              links: [{ text: "OZmall 線上訂位", url: "https://www.ozmall.co.jp/restaurant/10481/" }] }
+            { choice: "首選", name: "AZABUDAI HILLS CAFE", note: "森 JP Tower B1F・推車友善・5 位請電洽 03-6277-6623 預約或現場候位", map: "AZABUDAI HILLS CAFE 東京都港区麻布台1-3-1", img: "https://transithospitalitymanagement.com/en/_wp/wp-content/uploads/2024/10/01-%EF%BC%8ARe_DSC_7106-1.jpg",
+              links: [{ text: "TableCheck 頁面（4位以下）", url: "https://www.tablecheck.com/ja/azabudai-hills-cafe/reserve/message" }] },
+            { choice: "備選", name: "Balcony by 6th", note: "3F・12/20 17:00–20:30 已滿，僅剩 20:45（偏晚，僅供現場候補參考）", map: "Balcony by 6th 東京都港区麻布台1-3-1", img: "https://balconyby6th.com/wp-content/themes/balconyby6th2023/img/02_balcony/01_balcony_top_sp.jpg",
+              links: [{ text: "TableCheck 查詢", url: "https://www.tablecheck.com/shops/balconyby6th/reserve" }] }
           ] }
       ]
     },
@@ -181,12 +184,12 @@ window.TRIP = {
           text: "預約平日場次。舊校舍改建的溫潤木育遊戲空間，避開週末人潮。1 樓設有推車停放處與電梯。",
           tags: ["book", "elevator"],
           places: [{ name: "東京おもちゃ美術館", note: "四谷", map: "東京おもちゃ美術館", img: "https://art-play.or.jp/area/asset/images/tokyo/img-05.jpg" }] },
-        { time: "12:15", kind: "meal", label: "午餐",
-          title: "しゃぶ禅 四谷店（步行即達）",
-          text: "從東京玩具美術館步行約 4–5 分鐘（12:00 開門），免搭車讓寶寶在想睡前先吃熱食。有和室座敷與個室包廂，提供涮涮鍋／壽喜燒午間定食（嫩牛肉、豆腐、蔬菜與烏龍麵）。",
-          tags: ["elevator"],
+        { time: "12:30", kind: "meal", label: "午餐",
+          title: "しゃぶ禅 四谷店（步行即達・個室座敷）",
+          text: "從東京玩具美術館步行約 4–5 分鐘（無 12:15 時段，可即時預約 12:00 或 12:30）。選「[個室] 座敷（禁煙）」（個室費另計 ¥330），免搭車讓寶寶在想睡前吃熱食（涮涮鍋／壽喜燒午間定食）。",
+          tags: ["book", "elevator"],
           places: [
-            { name: "しゃぶ禅 四谷店", note: "四谷三丁目 6F・有包廂與和室（可預約）", map: "しゃぶ禅 四谷店 東京都新宿区四谷3-8", img: "https://imgfp.hotp.jp/IMGH/43/61/P046754361/P046754361_480.jpg",
+            { name: "しゃぶ禅 四谷店", note: "四谷三丁目 6F・12:00 / 12:30 可訂 [個室] 座敷（禁煙・個室費 ¥330）", map: "しゃぶ禅 四谷店 東京都新宿区四谷3-8", img: "https://imgfp.hotp.jp/IMGH/43/61/P046754361/P046754361_480.jpg",
               links: [{ text: "HotPepper 線上預約", url: "https://www.hotpepper.jp/strJ000030238/" }] }
           ] },
         { time: "13:00", end: "15:00", kind: "nap", label: "移動＋午睡",
@@ -201,16 +204,17 @@ window.TRIP = {
             { name: "表参道ヒルズ Omotesando Hills", note: "全館平緩坡道＋電梯與哺乳室，好推車", map: "表参道ヒルズ 東京都渋谷区神宮前4-12-10", img: "https://www.omotesandohills.com/events/images/OH_Winter_Hitosara2026_w1280h770.jpg" },
             { name: "キデイランド原宿店 KIDDY LAND", note: "電梯直達各樓層・吉伊卡哇／史努比／Tomica 玩具", map: "キデイランド原宿店 東京都渋谷区神宮前6-1-9", img: "https://d2goguvysdoarq.cloudfront.net/system/facility_photos/photos/78575/normal.jpg?1474014797" }
           ] },
-        { time: "16:30", kind: "sight", label: "聖誕點燈",
+        { time: "16:30", end: "17:05", kind: "sight", label: "聖誕點燈",
           title: "表參道燈飾漫步",
-          text: "約 16:30 天黑點燈，從 KIDDY LAND／表參道 Hills 沿櫸木大道往表參道站方向散步，欣賞 Dior 聖誕限定點燈（邊走邊拍約 30–40 分鐘）。12 月傍晚較冷，之後建議帶長輩與寶寶進表參道 Hills 吹暖氣、換尿布，或提早至ののあおやま休息，18:00 準時入座晚餐。",
+          text: "16:30 天黑點燈後，從 KIDDY LAND／表參道 Hills 沿櫸木大道往表參道站方向散步拍 Dior 聖誕點燈（約 30 分鐘），接著準時前往「THE BELCOMO」吃 17:15 晚餐（若改吃 18:00 備選，可先進表參道 Hills 吹暖氣休息）。",
           tags: ["xmas"],
           places: [{ name: "表参道 イルミネーション", map: "表参道ヒルズ 東京都渋谷区神宮前4-12-10", img: "https://omotesando.or.jp/wp/wp-content/gallery/illumi2026_type2/2026-024.jpg" }] },
-        { time: "18:00", kind: "meal", label: "晚餐",
-          title: "青山／表參道晚餐",
-          text: "餐後步行約 5 分鐘至表參道站，搭半藏門線免轉車直達回錦糸町（車程約 26 分鐘）。",
+        { time: "17:15", kind: "meal", label: "晚餐",
+          title: "青山／表參道晚餐（THE BELCOMO 17:15）",
+          text: "THE BELCOMO 17:30–19:45 全滿，改訂有空位的 17:15（或 17:00）場次，店內最多放 2 台推車，逾時 15 分自動取消。餐後步行約 5 分鐘至表參道站，搭半藏門線直達回錦糸町（約 26 分鐘）。",
+          tags: ["book"],
           places: [
-            { choice: "首選", name: "THE BELCOMO", note: "THE AOYAMA GRAND HOTEL 4F・電梯直達、推車友善，義大利麵／薯條／漢堡排與日式菜色", map: "THE BELCOMO 東京都港区北青山2-14-4", img: "https://ximg.retty.me/crop/s600x600/-/retty/img_repo/l/01/29140328.jpg",
+            { choice: "首選", name: "THE BELCOMO", note: "THE AOYAMA GRAND HOTEL 4F・17:00 / 17:15 有空位（逾時 15 分取消）", map: "THE BELCOMO 東京都港区北青山2-14-4", img: "https://ximg.retty.me/crop/s600x600/-/retty/img_repo/l/01/29140328.jpg",
               links: [{ text: "TableCheck 線上訂位", url: "https://www.tablecheck.com/ja/belcomo" }] },
             { choice: "備選", name: "とんかつ まい泉 青山本店", note: "表參道 Hills 後方步行 3 分・軟嫩腰內豬排、有兒童餐與兒童椅，推車可入", map: "とんかつ まい泉 青山本店 東京都渋谷区神宮前4-8-5", img: "https://mai-sen.com/wp-content/uploads/2026/06/20260903123441-66bb0ea83c57da6482851cbddb309d35.webp" },
             { choice: "備選", name: "やさい家めい Yasaiya Mei", note: "表參道 Hills 3F・時令蔬菜涮涮鍋，免走出室外", map: "やさい家めい 表参道ヒルズ", img: "https://restaurant.img-ikyu.com/rsDatas/rsData104000/r103792/orig/103792ga10000020.jpg?auto=compress%2Cformat&lossless=0&fit=crop&w=1400&h=700" }
@@ -235,11 +239,11 @@ window.TRIP = {
           places: [{ name: "PLAY! PARK ERIC CARLE", note: "二子玉川 Rise Town Front 8F", map: "PLAY! PARK ERIC CARLE 二子玉川", img: "https://image.asoview-media.com/image/production/base/162979/71d5e65c-0a95-4f23-aa63-b05c13bb7279.jpeg",
             links: [{ text: "官方線上購票", url: "https://www.e-tix.jp/playec/" }] }] },
         { time: "11:15", end: "12:45", kind: "meal", label: "午餐",
-          title: "100本のスプーン",
-          text: "超級親子友善：精緻成人排餐、木質幼兒餐椅、免費現做離乳食。建議預約 11:00 場次。",
+          title: "100本のスプーン（現場抽號候位）",
+          text: "線上預約已滿，但保留大量當日現場席！建議 10:30–11:00 先派 1 位大人去抽號候位。超級親子友善：精緻成人排餐、木質幼兒餐椅、免費現做離乳食。",
           tags: ["book"],
-          places: [{ name: "100本のスプーン FUTAKOTAMAGAWA", note: "二子玉川 Rise Terrace Market 2F", map: "100本のスプーン FUTAKOTAMAGAWA", img: "https://100spoons.com/wp-content/themes/100spoons/img/fk/fh-1.jpg",
-            links: [{ text: "TableCheck 線上預約", url: "https://www.tablecheck.com/ja/100spoons-futakotamagawa/reserve/message" }] }] },
+          places: [{ name: "100本のスプーン FUTAKOTAMAGAWA", note: "二子玉川 Rise Terrace Market 2F・10:30–11:00 抽當日現場席", map: "100本のスプーン FUTAKOTAMAGAWA", img: "https://100spoons.com/wp-content/themes/100spoons/img/fk/fh-1.jpg",
+            links: [{ text: "TableCheck 頁面", url: "https://www.tablecheck.com/ja/100spoons-futakotamagawa/reserve/message" }] }] },
         { time: "13:00", end: "15:00", kind: "nap", label: "寶寶午睡",
           title: "推車午睡・悠閒逛街",
           text: "寶寶在推車內熟睡，大人在二子玉川 Rise、玉川高島屋 S.C. 或蔦屋家電慢慢逛。",
@@ -258,9 +262,10 @@ window.TRIP = {
           ] },
         { time: "18:00", kind: "meal", label: "晚餐",
           title: "Yakitori Next Circle（首選）／喫茶ニット・しらつゆ（備選）",
-          text: "從櫻新町搭田園都市線直通半藏門線（免轉車約 40 分鐘）回錦糸町吃晚餐！首選全席禁煙的炭火燒鳥「Yakitori Next Circle」；若想吃清淡洋食或早點休息，備選有飯店旁的「喫茶ニット（營業至 20:00）」與老牌洋食「しらつゆ（晚餐 17:30–22:00，推車需收折）」。",
+          text: "從櫻新町搭田園都市線直通半藏門線（免轉車約 40 分鐘）回錦糸町吃晚餐！首選「Yakitori Next Circle」線上選 5 名滿席，但 4 名／6 名 18:00 皆有空位，建議電洽 03-3631-3880 確認 4 大 1 小（取消罰金為前日 ¥2,000／當日 ¥4,000 每人）；備選有免訂位的「喫茶ニット」與「しらつゆ」。",
           places: [
-            { choice: "首選", name: "Yakitori Next Circle（ヤキトリネクストサークル）", note: "錦糸町南口・17:00–23:00・全席禁煙・Google 4.7★", map: "Yakitori Next Circle 東京都墨田区江東橋2-16-8", img: "https://imgfp.hotp.jp/IMGH/58/73/P046765873/P046765873_480.jpg" },
+            { choice: "首選", name: "Yakitori Next Circle（ヤキトリネクストサークル）", note: "錦糸町南口・17:00–23:00・全席禁煙・4 大 1 小建議電洽 03-3631-3880 預約", map: "Yakitori Next Circle 東京都墨田区江東橋2-16-8", img: "https://imgfp.hotp.jp/IMGH/58/73/P046765873/P046765873_480.jpg",
+              links: [{ text: "官網 WEB 予約", url: "https://yakitori-nextcircle.com/" }] },
             { choice: "備選", name: "喫茶ニット（Café Knit）", note: "江東橋 4-26-12・11:00–20:00・60 席全席禁煙・拿坡里麵／厚鬆餅", map: "ニット 東京都墨田区江東橋4-26-12", img: "https://tblg.k-img.com/restaurant/images/Rvw/70186/640x640_rect_70186717.jpg" },
             { choice: "備選", name: "洋食 しらつゆ（Shiratsuyu）", note: "錦糸 4-1-7・17:30–22:00（L.O. 21:15）・全席禁煙・漢堡排／蛋包飯", map: "レストラン シラツユ 東京都墨田区錦糸4-1-7", img: "https://ximg.retty.me/crop/s700x700/q80/das/-/retty/img_repo/2l/01/39890815.jpg" }
           ] }

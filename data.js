@@ -183,7 +183,8 @@ window.TRIP = {
           title: "東京玩具美術館",
           text: "預約平日場次。舊校舍改建的溫潤木育遊戲空間，避開週末人潮。1 樓設有推車停放處與電梯。",
           tags: ["book", "elevator"],
-          places: [{ name: "東京おもちゃ美術館", note: "四谷", map: "東京おもちゃ美術館", img: "https://art-play.or.jp/area/asset/images/tokyo/img-05.jpg" }] },
+          places: [{ name: "東京おもちゃ美術館", note: "四谷", map: "東京おもちゃ美術館", img: "https://art-play.or.jp/area/asset/images/tokyo/img-05.jpg",
+            links: [{ text: "電子門票 PDF", url: "https://drive.google.com/file/d/1g1FikRQS022Oz5JCJAjVAk-edXKbn0-T/view?usp=sharing" }] }] },
         { time: "12:30", kind: "meal", label: "午餐",
           title: "しゃぶ禅 四谷店（步行即達・個室座敷）",
           text: "從東京玩具美術館步行約 4–5 分鐘（無 12:15 時段，可即時預約 12:00 或 12:30）。選「[個室] 座敷（禁煙）」（個室費另計 ¥330），免搭車讓寶寶在想睡前吃熱食（涮涮鍋／壽喜燒午間定食）。",
@@ -323,7 +324,9 @@ window.TRIP = {
     { date: "12/18（五）18:00", text: "晚餐備選：窯MARU 亀戸（首選 MUJI 免預約）", links: [{ text: "HotPepper 預約", url: "https://www.hotpepper.jp/strJ003763500/" }] },
     { date: "12/20（日）18:00", text: "麻布台之丘晚餐：Balcony by 6th（首選）／ AZABUDAI HILLS CAFE（備選）", links: [
       { text: "AZABUDAI HILLS CAFE", url: "https://www.ozmall.co.jp/restaurant/10481/" }] },
-    { date: "12/21（一）10:00", text: "四谷「東京玩具美術館」平日場次門票" },
+    { date: "12/21（一）10:00", text: "四谷「東京玩具美術館」平日場次門票（已購票）", links: [
+      { text: "電子門票 PDF", url: "https://drive.google.com/file/d/1g1FikRQS022Oz5JCJAjVAk-edXKbn0-T/view?usp=sharing" }
+    ] },
     { date: "12/22（二）10:00", text: "PLAY! PARK ERIC CARLE 1 日券（已購票）", links: [
       { text: "電子門票 PDF", url: "https://drive.google.com/file/d/1zy427Bh-HrV-jMOe0M3J1TG8eGs8-F0y/view?usp=sharing" },
       { text: "官方線上購票", url: "https://www.e-tix.jp/playec/" }

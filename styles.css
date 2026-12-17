@@ -209,7 +209,7 @@ svg.i { width: 1.1em; height: 1.1em; flex: none; stroke: currentColor; fill: non
   background: var(--tint); padding: 3px 12px 3px 10px; border-radius: 6px;
 }
 .card h3 { font-size: 1.4rem; margin: 10px 0 6px; color: var(--ink); overflow-wrap: anywhere; }
-.card .text { color: var(--ink-2); }
+.card .text { color: var(--ink-2); white-space: pre-line; }
 
 .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
 .tag { display: inline-flex; align-items: center; gap: 6px; font-size: .95rem; font-weight: 600; padding: 3px 10px; border-radius: 6px; background: var(--stone); color: var(--ink-2); }

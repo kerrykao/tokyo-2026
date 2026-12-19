@@ -69,36 +69,34 @@ window.TRIP = {
       ]
     },
     {
-      n: 2, code: "DAY 02", en: "Skytree & Aquarium", photo: "photos/day2.jpg",
+      n: 2, code: "DAY 02", en: "Skytree & Kids Play", photo: "photos/day2.jpg",
       date: "2026-12-19", md: "12/19", wd: "六", color: "indigo",
       title: "晴空塔全日",
-      sub: "免移動・推車午睡・聖誕點燈",
+      sub: "兒童遊戲區・手打蕎麥麵・聖誕點燈",
       blocks: [
-        { time: "08:00", end: "12:00", kind: "coffee", label: "早午餐＋水族館",
-          title: "清澄白河／押上早午餐 → 墨田水族館",
-          text: "從錦糸町搭半藏門線 2 站（約 5 分鐘）到清澄白河享用澳式早午餐與手沖，餐後再搭半藏門線 3 站（約 7 分鐘）至押上站；若想就近或避開人潮，可從飯店步行約 13 分鐘前往 BERTH COFFEE ROASTERY \"Haru\"，再步行約 12 分鐘到晴空塔。接著逛 5–6F 墨田水族館，全館平緩無障礙坡道，推車順暢。",
+        { time: "08:00", end: "12:00", kind: "coffee", label: "早午餐＋遊戲區",
+          title: "清澄白河／押上早午餐 → 晴空塔兒童遊戲區",
+          text: "從錦糸町出發至晴空塔（東京晴空街道 Solamachi），改去 5F 室內兒童遊戲區讓寶寶放電（未前往墨田水族館），全館無障礙電梯推車順暢。",
           tags: ["coffee", "elevator"],
           places: [
-            { choice: "首選", name: "iki ESPRESSO", note: "清澄白河・澳式早午餐（週六 08:00 開門）", map: "iki ESPRESSO 清澄白河", img: "https://iki-espresso.com/cdn/shop/files/iki_Espresso_2.jpg?v=1750405368&width=3840" },
-            { choice: "備選", name: "BERTH COFFEE ROASTERY \"Haru\"", note: "錦糸町⇄押上之間（墨田区横川2-7-2）・週六 08:00 開門，自家焙煎咖啡與烘焙點心，僅收無現金", map: "BERTH COFFEE ROASTERY \"Haru\" 東京都墨田区横川2-7-2", img: "https://d1ospfmxl6u5t3.cloudfront.net/shop_photo/226/F7oEjNNdTZjlSXXp.jpg" },
-            { name: "すみだ水族館 墨田水族館", note: "東京晴空塔城 5–6F", map: "すみだ水族館", img: "https://upload.wikimedia.org/wikipedia/commons/e/e7/Sumida-Aquarium-1.jpg" }
+            { choice: "首選", name: "iki ESPRESSO", note: "清澄白河・澳式早午餐", map: "iki ESPRESSO 清澄白河", img: "https://iki-espresso.com/cdn/shop/files/iki_Espresso_2.jpg?v=1750405368&width=3840" },
+            { choice: "備選", name: "BERTH COFFEE ROASTERY \"Haru\"", note: "錦糸町⇄押上之間（墨田区横川2-7-2）・自家焙煎咖啡", map: "BERTH COFFEE ROASTERY \"Haru\" 東京都墨田区横川2-7-2", img: "https://d1ospfmxl6u5t3.cloudfront.net/shop_photo/226/F7oEjNNdTZjlSXXp.jpg" },
+            { name: "ちきゅうのにわ／ソラフルパーク（兒童遊戲區）", note: "東京晴空街道 Solamachi 5F 室內親子遊戲空間", map: "ちきゅうのにわ 東京ソラマチ店", img: "https://prcdn.freetls.fastly.net/release_image/41446/290/41446-290-cdf2aca2e5b41cf2884d84cb843802f3-800x358.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260" }
           ] },
         { time: "12:00", kind: "meal", label: "午餐",
-          title: "晴空街道手打蕎麥麵／日式定食／高空涮涮鍋",
-          text: "看完水族館直接上樓用餐，少負擔、長輩與寶寶都好入口。",
+          title: "酒彩蕎麦 初代 東京ソラマチ店",
+          text: "玩完兒童遊戲區後上 6F 享用「酒彩蕎麦 初代」手打蕎麥麵、烏龍麵與招牌白色咖哩烏龍，溫熱湯麵長輩與寶寶都好入口。",
           tags: ["elevator"],
           places: [
-            { choice: "首選", name: "酒彩蕎麦 初代 東京ソラマチ店", note: "晴空街道 6F・手打蕎麥麵、烏龍麵與招牌白色咖哩烏龍，溫熱湯麵長輩與寶寶都好入口", map: "酒彩蕎麦 初代 東京ソラマチ店 東京都墨田区押上1-1-2", img: "https://imgfp.hotp.jp/IMGH/88/81/P039688881/P039688881_238.jpg" },
-            { choice: "備選", name: "おぼんdeごはん 東京ソラマチ店", note: "晴空街道 6F・手作日式均衡定食（烤魚、肉類、豆腐時蔬與五穀飯），推車友善、方便分食給寶寶", map: "おぼんdeごはん 東京ソラマチ店", img: "https://byo.co.jp/Portals/0/10obondegohan/sliderimg3.jpg" },
-            { choice: "景觀備選", name: "熊本あか牛しゃぶしゃぶ甲梅", note: "晴空街道 31F・高樓景觀熊本赤牛涮涮鍋，清湯川燙蔬菜與嫩牛肉，長輩與幼兒皆宜", map: "熊本あか牛しゃぶしゃぶ甲梅 東京ソラマチ店", img: "https://restaurant.img-ikyu.com/rsDatas/rsData145500/r145179/orig/145179ga10000015.jpg?auto=compress%2Cformat&lossless=0&fit=crop&w=1400&h=700" }
+            { name: "酒彩蕎麦 初代 東京ソラマチ店", note: "晴空街道 6F・手打蕎麥麵、烏龍麵與白色咖哩烏龍", map: "酒彩蕎麦 初代 東京ソラマチ店 東京都墨田区押上1-1-2", img: "https://imgfp.hotp.jp/IMGH/88/81/P039688881/P039688881_238.jpg" }
           ] },
         { time: "13:00", end: "15:00", kind: "nap", label: "寶寶午睡",
-          title: "推車午睡・商場漫步",
-          text: "寶寶在 Solamachi 內推車午睡，大人分組逛街或喝咖啡。也可以搭半藏門線 1 站（約 2 分鐘）或步行約 15 分鐘回飯店休息，或順逛 5F 全新親子空間。",
+          title: "推車午睡・晴空塔商場漫步",
+          text: "寶寶在晴空街道 Solamachi 內推車午睡，大人分組逛晴空塔商場或喝手沖咖啡，或回飯店休息。",
           tags: ["nap", "coffee"],
           places: [
-            { name: "UNLIMITED COFFEE BAR", note: "晴空塔旁・產區手沖", map: "UNLIMITED COFFEE BAR 押上", img: "https://san-tatsu.jp/assets/uploads/2021/09/09092810/UNLIMITED-COFFEE-BAR1-750x501.jpg" },
-            { name: "ちきゅうのにわ／ソラフルパーク", note: "Solamachi 5F 親子空間", map: "ちきゅうのにわ 東京ソラマチ店", img: "https://prcdn.freetls.fastly.net/release_image/41446/290/41446-290-cdf2aca2e5b41cf2884d84cb843802f3-800x358.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260" }
+            { name: "東京スカイツリータウン・ソラマチ", note: "晴空塔商場漫步", map: "東京ソラマチ", img: "https://www.tokyo-skytree.jp/files/images/header/img_kv02-sp.webp" },
+            { name: "UNLIMITED COFFEE BAR", note: "晴空塔旁・產區手沖", map: "UNLIMITED COFFEE BAR 押上", img: "https://san-tatsu.jp/assets/uploads/2021/09/09092810/UNLIMITED-COFFEE-BAR1-750x501.jpg" }
           ] },
         { time: "16:00", kind: "sight", label: "聖誕點燈",
           title: "晴空塔 Dream Christmas",
@@ -117,54 +115,60 @@ window.TRIP = {
       ]
     },
     {
-      n: 3, code: "DAY 03", en: "Zoshigaya & Azabudai", photo: "photos/day3.jpg",
+      n: 3, code: "DAY 03", en: "Azabudai Hills Rainy Day", photo: "photos/day3.jpg",
       date: "2026-12-20", md: "12/20", wd: "日", color: "matcha",
-      title: "鬼子母神堂還願",
-      sub: "手創市集・麻布台之丘聖誕老人",
+      title: "麻布台之丘全日（雨天室內方案）",
+      sub: "地下直結零淋雨・森林家族・聖誕老人見面會",
       blocks: [
-        { time: "08:30", kind: "coffee", label: "咖啡",
-          title: "私立珈琲小学校 或 BLUE BREW",
-          text: "週日皆 08:00 開門：首選「私立珈琲小学校」離飯店步行約 7 分鐘（精品咖啡配無添加布丁，可外帶至錦糸公園長椅）；若想體驗古民家自家焙煎，也可搭計程車約 6 分鐘去京島「BLUE BREW COFFEE ROASTER」。餐後從錦糸町站搭 JR 總武線 → 秋葉原轉山手線至池袋，再轉都電荒川線或副都心線前往鬼子母神堂（車程約 35–40 分鐘）。",
-          tags: ["coffee"],
+        { time: "09:30", end: "10:15", kind: "transit", label: "零淋雨交通",
+          title: "直達麻布台之丘（神谷町 5 號／六本木一丁目 4 號直結）",
+          text: "因雨雪降溫且手創市集中止，取消鬼子母神堂行程，直接進全室內「麻布台之丘」！\n• 推薦走法（最短走路）：JR 錦糸町站南口搭總武線 3 站到秋葉原（約 6 分）→ 轉日比谷線至「神谷町站」（搭最後節車廂，走飯倉方面改札）→ 跟著「5 番出口・麻布台ヒルズ」地下連通道直通 Garden Plaza A B1。\n• 備選走法：半藏門線錦糸町 → 永田町轉南北線 → 「六本木一丁目站」務必走「4 番出口（セントラルウォーク）」地下直結通道（勿走舊 2 號出口）。\n• 館內零淋雨口訣：1 樓是戶外會淋雨，跨棟一律搭電梯回 B1 走 Central Walk 地下連通道！",
+          tags: ["elevator", "warm"],
           places: [
-            { choice: "首選", name: "Coffee Elementary School（私立珈琲小学校）", note: "錦糸公園旁・全席禁煙", map: "私立珈琲小学校 錦糸公園校舎 東京都墨田区錦糸4-9-9", img: "https://tblg.k-img.com/restaurant/images/Rvw/312105/640x640_rect_133b4b5e4a97f3000a24f0a01a9db864.jpg" },
-            { choice: "備選", name: "BLUE BREW COFFEE ROASTER", note: "京島古民家自家焙煎・週日 08:00 開門", map: "BLUE BREW COFFEE ROASTER 東京都墨田区京島2-25-3", img: "https://ximg.retty.me/crop/s320x320/q80/das/-/retty/img_repo/2l/01/38834234.jpg" }
+            { name: "麻布台ヒルズ（神谷町駅 5 番出口直結）", note: "地下直結 Garden Plaza A B1・免出地面零淋雨", map: "麻布台ヒルズ 東京都港区麻布台1-3-1", img: "https://www.azabudai-hills.com/sp/christmashills/assets/images/top/kv.jpg?0929" }
           ] },
-        { time: "10:00", end: "11:30", kind: "sight", label: "還願＋市集",
-          title: "雜司谷鬼子母神堂・手創市集",
-          text: "祈福還願：授與所 09:00–16:00 可歸還舊御守、祈求平安。同時逛手創市集（10:00–16:00，鬼子母神堂與大鳥神社境內，手作職人市集，雨天中止）。",
+        { time: "10:15", end: "11:30", kind: "coffee", label: "咖啡＋快閃",
+          title: "森林家族冬季市集 ＋ % ARABICA B1 咖啡",
+          text: "神谷町 5 號出口一進來就是 Garden Plaza A B1「森林家族冬季快閃市集（免費入場・11:00 開門）」與 Gallery Café 限定拿鐵；先往內走 1 分鐘到 Garden Plaza B B1 喝 % ARABICA 熱拿鐵暖身（推車友善）。若想看光影展，同層 D 電梯旁即為全室內 teamLab Borderless（0–3 歲免費）。",
+          tags: ["coffee", "xmas"],
           places: [
-            { name: "雑司ヶ谷 鬼子母神堂", map: "雑司ヶ谷鬼子母神堂 東京都豊島区雑司が谷3-15-20", img: "https://online.bunka.go.jp/heritage/43967/_209344/43967_209344962182708427078_900.jpg" },
-            { name: "雑司ヶ谷 手創り市", note: "雨天中止", map: "雑司ヶ谷鬼子母神堂 東京都豊島区雑司が谷3-15-20", img: "https://toden-arakawasen.tokyo-np.co.jp/toden-wp/wp-content/uploads/2020/09/vol7_02.jpg" }
+            { name: "POP UP BOX 森林家族冬季市集", note: "Garden Plaza A B1・12/5–12/27 免費入場・11:00 開門", map: "麻布台ヒルズ ガーデンプラザA 東京都港区虎ノ門5-8-1", img: "https://www.azabudai-hills.com/assets/images/events/2026/20261205_0472_pic_01.jpg" },
+            { name: "% ARABICA 東京 B1 店", note: "Garden Plaza B B1・08:00–20:00・推車友善・自家烘豆", map: "% ARABICA Tokyo Azabudai Hills B1", img: "https://www.azabudai-hills.com/assets/images/gourmet_shops/shop/0078_01.jpg" }
           ] },
-        { time: "11:30", end: "12:45", kind: "meal", label: "午餐",
-          title: "隠れ房 池袋店（備案：杵屋 烏龍麵）",
-          text: "從鬼子母神堂步行約 12–15 分鐘（或搭都電荒川線 1 站至東池袋四丁目再步行約 8 分鐘）。「隠れ房」一休可訂但無純訂位，僅限午餐會席 ¥2,500 起／人（篩選乳幼児可後僅剩禁煙沙發桌席，推車寄櫃檯，當日取消收 100%）；不想受限套餐可改選免預約的 Sunshine City Alpa 3F「杵屋」手打烏龍麵。",
+        { time: "11:30", end: "12:45", kind: "meal", label: "室內午餐",
+          title: "麻布台之丘午餐（順便先登記 B1 晚餐）",
+          text: "沿 B1 地下通道至 Tower Plaza B1，先向「AZABUDAI HILLS CAFE」現場登記今晚 17:30／18:00 5 位（03-6277-6623）。午餐全在館內吹暖氣享用，不淋一滴雨。",
           tags: ["elevator"],
           places: [
-            { name: "隠れ房 池袋店", note: "東池袋 6F・一休可訂禁煙沙發桌席（僅限會席 ¥2,500 起／推車寄櫃檯）", map: "隠れ房 池袋店 東京都豊島区東池袋1-41-4", img: "https://imgfp.hotp.jp/IMGH/30/23/P022523023/P022523023_480.jpg",
-              links: [{ text: "一休線上訂位", url: "https://restaurant.ikyu.com/115904" }] },
-            { name: "杵屋 サンシャインシティ アルパ店", note: "免預約備案・Alpa 3F 手打烏龍麵（有兒童餐、商場電梯與哺乳室齊全）", map: "杵屋 サンシャインシティ アルパ 東京都豊島区東池袋3-1-1", img: "https://gourmet-kineya.co.jp/showByFilepath/uploads/brand/images/Frame-85.webp" }
+            { choice: "首選", name: "蕎麦前 山都（Tower Plaza 3F）", note: "週日 11:30–14:00・溫熱手打蕎麥麵與日式小菜，雨天暖胃首選", map: "蕎麦前 山都 麻布台ヒルズ 東京都港区麻布台1-3-1", img: "https://www.azabudai-hills.com/assets/images/gourmet_shops/shop/0053_01.jpg" },
+            { choice: "備選", name: "Sta. 麻布台（Garden Plaza B B1）", note: "11:00–23:00・手作日式家常定食（豆腐／蔬菜／主菜），好分食給寶寶", map: "Sta. 麻布台 東京都港区虎ノ門5-9-1", img: "https://www.azabudai-hills.com/assets/images/events/2026/20260417_01_event_01.jpg" },
+            { choice: "備選", name: "RACINES（Tower Plaza 3F）", note: "11:00–22:00・新鮮蔬食與義式料理，親子友善", map: "RACINES 麻布台ヒルズ 東京都港区麻布台1-3-1", img: "https://www.azabudai-hills.com/assets/images/gourmet_shops/shop/ah0100_02.jpg" }
           ] },
-        { time: "13:00", end: "15:00", kind: "nap", label: "移動＋午睡",
-          title: "地鐵移動・推車午睡",
-          text: "東池袋站搭有樂町線 → 永田町站轉南北線 → 六本木一丁目站（車程約 25 分鐘）。無障礙地下連通道直通麻布台之丘，寶寶在推車內午睡。",
-          tags: ["nap", "elevator"],
-          places: [{ name: "六本木一丁目駅", map: "六本木一丁目駅", img: "https://upload.wikimedia.org/wikipedia/commons/e/ee/Roppongi_1chome-Station-2005-10-24_2.jpg" }] },
-        { time: "15:00", end: "18:00", kind: "sight", label: "聖誕市集",
-          title: "麻布台之丘聖誕市集",
-          text: "中央廣場的 Cartier 聖誕樹與聖誕市集，並參加 12/20（日）限定的聖誕老人見面會。",
-          tags: ["xmas"],
-          places: [{ name: "麻布台ヒルズ Azabudai Hills", note: "中央廣場", map: "麻布台ヒルズ 東京都港区麻布台1-3-1", img: "https://www.azabudai-hills.com/sp/christmashills/assets/images/top/kv.jpg?0929" }] },
-        { time: "18:00", kind: "meal", label: "晚餐",
-          title: "麻布台之丘晚餐（AZABUDAI HILLS CAFE 首選）",
-          text: "原首選 Balcony by 6th 17:00–20:30 已客滿（僅剩 20:45 對幼兒偏晚），改以「AZABUDAI HILLS CAFE」為首選；因 OZmall 暫停服務且線上僅開放 4 位，請電洽 03-6277-6623 預約 5 位（或當日現場候位）。餐後從六本木一丁目站搭南北線 → 永田町站轉半藏門線回錦糸町（約 28–32 分鐘）。",
-          tags: ["book"],
+        { time: "13:00", end: "15:00", kind: "nap", label: "午睡＋逛街",
+          title: "推車午睡・大垣書店繪本區 ＆ 4F 咖啡",
+          text: "寶寶在溫暖寬敞的 Tower Plaza 2F–4F 走廊推車午睡（館內設 3 處哺乳室／尿布台）。大人輪流逛 4F「大垣書店（含 p.4 Ehon GALLERY 繪本區）」、同層「% ARABICA 4F 店」與 1F–3F 選品店。",
+          tags: ["nap", "coffee", "elevator"],
           places: [
-            { choice: "首選", name: "AZABUDAI HILLS CAFE", note: "森 JP Tower B1F・推車友善・5 位請電洽 03-6277-6623 預約或現場候位", map: "AZABUDAI HILLS CAFE 東京都港区麻布台1-3-1", img: "https://transithospitalitymanagement.com/en/_wp/wp-content/uploads/2024/10/01-%EF%BC%8ARe_DSC_7106-1.jpg",
+            { name: "大垣書店 麻布台ヒルズ店", note: "Tower Plaza 4F・11:00–20:00・附繪本藝廊與禮品書展", map: "大垣書店 麻布台ヒルズ店 東京都港区麻布台1-3-1", img: "https://www.azabudai-hills.com/assets/images/gourmet_shops/shop/ah0025_01.jpg" },
+            { name: "% ARABICA 東京 4F 店", note: "Tower Plaza 4F・11:00–20:00・就在大垣書店旁", map: "% ARABICA Tokyo Azabudai Hills 4F", img: "https://www.azabudai-hills.com/assets/images/gourmet_shops/shop/ah0077_02.jpg" }
+          ] },
+        { time: "15:00", end: "17:30", kind: "sight", label: "聖誕＋市集",
+          title: "尋找聖誕老人見面會 ＋ 室內美食市集",
+          text: "參加 12/20（日）限定的「聖誕老人館內見面會」，聖誕老人會不定點現身館內各處，邊逛室內邊找聖誕老人拍照！接著走 B1 連通道去 Garden Plaza C B1「Azabudai Hills Market」逛東京最美室內美食＆甜點市集；雨小時可從 1F 屋簷下遠拍 Cartier 聖誕樹。",
+          tags: ["xmas"],
+          places: [
+            { name: "麻布台ヒルズ 館內聖誕老人見面會", note: "12/20 週日限定・館內各處不定點現身・免費拍照", map: "麻布台ヒルズ 東京都港区麻布台1-3-1", img: "https://www.azabudai-hills.com/sp/christmashills/assets/images/top/kv.jpg?0929" },
+            { name: "Azabudai Hills Market", note: "Garden Plaza C B1・10:00–20:00・全室內高級熟食／甜點／水果市集", map: "Azabudai Hills Market 東京都港区麻布台1-2-4", img: "https://www.azabudai-hills.com/assets/images/floor_map/floor_b1f.jpg" }
+          ] },
+        { time: "17:30", kind: "meal", label: "提早晚餐",
+          title: "麻布台之丘晚餐（避開入夜轉雪）",
+          text: "今晚入夜後東京有雨轉濕雪機率，建議 17:30 提早晚餐、19:00 前走地下通道直進地鐵回飯店！若大家累了，也可直接於 Garden Plaza C B1「Azabudai Hills Market」外帶壽司／熟食／甜點回 MIMARU 房間餐桌享用。",
+          tags: ["book", "warm"],
+          places: [
+            { choice: "首選", name: "AZABUDAI HILLS CAFE", note: "Tower Plaza B1・推車可直接入座、有兒童椅・5 位現場或電洽 03-6277-6623", map: "AZABUDAI HILLS CAFE 東京都港区麻布台1-3-1", img: "https://transithospitalitymanagement.com/en/_wp/wp-content/uploads/2024/10/01-%EF%BC%8ARe_DSC_7106-1.jpg",
               links: [{ text: "TableCheck 頁面（4位以下）", url: "https://www.tablecheck.com/ja/azabudai-hills-cafe/reserve/message" }] },
-            { choice: "備選", name: "Balcony by 6th", note: "3F・12/20 17:00–20:30 已滿，僅剩 20:45（偏晚，僅供現場候補參考）", map: "Balcony by 6th 東京都港区麻布台1-3-1", img: "https://balconyby6th.com/wp-content/themes/balconyby6th2023/img/02_balcony/01_balcony_top_sp.jpg",
-              links: [{ text: "TableCheck 查詢", url: "https://www.tablecheck.com/shops/balconyby6th/reserve" }] }
+            { choice: "備選", name: "RACINES／蕎麦前 山都（Tower Plaza 3F）", note: "館內電梯直達・免出室外（山都晚餐 17:30 開始）", map: "RACINES 麻布台ヒルズ 東京都港区麻布台1-3-1", img: "https://www.azabudai-hills.com/assets/images/gourmet_shops/shop/ah0100_02.jpg" },
+            { choice: "外帶方案", name: "Azabudai Hills Market 外帶回飯店", note: "Garden Plaza C B1・10:00–20:00・熟食／握壽司／甜點", map: "Azabudai Hills Market 東京都港区麻布台1-2-4", img: "https://www.azabudai-hills.com/assets/images/floor_map/floor_b1f.jpg" }
           ] }
       ]
     },
@@ -283,7 +287,7 @@ window.TRIP = {
       blocks: [
         { time: "08:00", end: "09:15", kind: "meal", label: "晨間早餐",
           title: "晨間咖啡與周邊麵包店",
-          text: "最後一天不趕行程。想喝精品咖啡可 08:00 去濱町「Single O Hamacho」（計程車約 10 分鐘／地鐵約 12 分鐘）；早餐可散步買飯店周邊 3 家週三有營業的麵包店回房享用（註：BLUE BREW COFFEE ROASTER 週三公休，已改排在 Day 3 週日）。",
+          text: "最後一天不趕行程。想喝精品咖啡可 08:00 去濱町「Single O Hamacho」（計程車約 10 分鐘／地鐵約 12 分鐘）；早餐可散步買飯店周邊 3 家週三有營業的麵包店回房享用（註：BLUE BREW COFFEE ROASTER 週三公休）。",
           tags: ["coffee"],
           places: [
             { name: "Single O Hamacho", note: "濱町・08:00 開門・晨間精品咖啡", map: "Single O Hamacho", img: "https://singleo.com.au/cdn/shop/files/Hamacho_Hero_686x.jpg?v=1694064325" },
@@ -322,8 +326,8 @@ window.TRIP = {
       { text: "Skytree Shuttle 預約", url: "https://www.japanbusonline.com/en/CourseSearch/11200540001" },
       { text: "利木津巴士時刻／訂位", url: "https://www.limousinebus.co.jp/en/line/detail/Narita-KinshichoToyochoAsakusa/" }] },
     { date: "12/18（五）18:00", text: "晚餐備選：窯MARU 亀戸（首選 MUJI 免預約）", links: [{ text: "HotPepper 預約", url: "https://www.hotpepper.jp/strJ003763500/" }] },
-    { date: "12/20（日）18:00", text: "麻布台之丘晚餐：Balcony by 6th（首選）／ AZABUDAI HILLS CAFE（備選）", links: [
-      { text: "AZABUDAI HILLS CAFE", url: "https://www.ozmall.co.jp/restaurant/10481/" }] },
+    { date: "12/20（日）17:30", text: "麻布台之丘晚餐：AZABUDAI HILLS CAFE（首選，5 位現場或電洽 03-6277-6623）", links: [
+      { text: "TableCheck（4位以下）", url: "https://www.tablecheck.com/ja/azabudai-hills-cafe/reserve/message" }] },
     { date: "12/21（一）10:00", text: "四谷「東京玩具美術館」平日場次門票（已購票）", links: [
       { text: "電子門票 PDF", url: "https://drive.google.com/file/d/1g1FikRQS022Oz5JCJAjVAk-edXKbn0-T/view?usp=sharing" }
     ] },

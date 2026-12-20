@@ -74,13 +74,12 @@ window.TRIP = {
       title: "晴空塔全日",
       sub: "兒童遊戲區・手打蕎麥麵・聖誕點燈",
       blocks: [
-        { time: "08:00", end: "12:00", kind: "coffee", label: "早午餐＋遊戲區",
-          title: "清澄白河／押上早午餐 → 晴空塔兒童遊戲區",
-          text: "從錦糸町出發至晴空塔（東京晴空街道 Solamachi），改去 5F 室內兒童遊戲區讓寶寶放電（未前往墨田水族館），全館無障礙電梯推車順暢。",
+        { time: "08:00", end: "12:00", kind: "coffee", label: "早餐咖啡＋遊戲區",
+          title: "私立珈琲小学校 → 晴空塔兒童遊戲區",
+          text: "早上先到錦糸公園旁的「Coffee Elementary School（私立珈琲小学校）」享用早餐與精品咖啡，接著前往晴空塔（東京晴空街道 Solamachi）5F 室內兒童遊戲區讓寶寶放電（未前往墨田水族館），全館無障礙電梯推車順暢。",
           tags: ["coffee", "elevator"],
           places: [
-            { choice: "首選", name: "iki ESPRESSO", note: "清澄白河・澳式早午餐", map: "iki ESPRESSO 清澄白河", img: "https://iki-espresso.com/cdn/shop/files/iki_Espresso_2.jpg?v=1750405368&width=3840" },
-            { choice: "備選", name: "BERTH COFFEE ROASTERY \"Haru\"", note: "錦糸町⇄押上之間（墨田区横川2-7-2）・自家焙煎咖啡", map: "BERTH COFFEE ROASTERY \"Haru\" 東京都墨田区横川2-7-2", img: "https://d1ospfmxl6u5t3.cloudfront.net/shop_photo/226/F7oEjNNdTZjlSXXp.jpg" },
+            { name: "Coffee Elementary School（私立珈琲小学校）", note: "錦糸公園旁・早餐與精品咖啡", map: "私立珈琲小学校 錦糸公園校舎 東京都墨田区錦糸4-9-9", img: "https://tblg.k-img.com/restaurant/images/Rvw/312105/640x640_rect_133b4b5e4a97f3000a24f0a01a9db864.jpg" },
             { name: "ちきゅうのにわ／ソラフルパーク（兒童遊戲區）", note: "東京晴空街道 Solamachi 5F 室內親子遊戲空間", map: "ちきゅうのにわ 東京ソラマチ店", img: "https://prcdn.freetls.fastly.net/release_image/41446/290/41446-290-cdf2aca2e5b41cf2884d84cb843802f3-800x358.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260" }
           ] },
         { time: "12:00", kind: "meal", label: "午餐",
